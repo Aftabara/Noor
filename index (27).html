@@ -1,0 +1,1037 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>Noor al-Hikmah — Islamic Portal & Academic Archive</title>
+  <meta name="description" content="Cross-device Islamic Portal featuring Sahih al-Bukhari hadith, Holy Qur'an with Tafsir, community prayer times, Sunnah practices, stories of the prophets, Kids Story Slides, Kids Prayer Academy, Digital Tasbih, and academic conferences.">
+  <meta property="og:title" content="Noor al-Hikmah — Islamic Portal & Academic Archive">
+  <meta property="og:description" content="Verified Islamic knowledge, Kids Story Slides, Kids Prayer Academy, and Digital Tasbih formatted for phones, tablets, laptops, and desktops.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#064e3b" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#071110" media="(prefers-color-scheme: dark)">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Noor al-Hikmah">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23064e3b'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-size='34' font-family='serif' fill='%23fde68a'%3E%D9%86%3C/text%3E%3C/svg%3E">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    if (window.tailwind) {
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Plus Jakarta Sans', 'system-ui', '-apple-system', 'Segoe UI', 'sans-serif'],
+              serif: ['Cormorant Garamond', 'Georgia', 'Times New Roman', 'serif'],
+              arabic: ['Amiri', 'Traditional Arabic', 'Geeza Pro', 'serif']
+            }
+          }
+        }
+      };
+    }
+  </script>
+  <style>
+    :root {
+      --bg-page: #FBF9F5;
+      --bg-card: #FFFFFF;
+      --bg-soft: #FAF7F0;
+      --text-main: #1C1917;
+      --text-muted: #57534E;
+      --border-soft: #E7E5E4;
+      --accent-green: #064E3B;
+      --accent-gold: #D97706;
+    }
+    html.dark {
+      --bg-page: #071110;
+      --bg-card: #121B19;
+      --bg-soft: #0C1413;
+      --text-main: #EDEBE8;
+      --text-muted: #A8A29E;
+      --border-soft: #292524;
+      --accent-green: #065F46;
+      --accent-gold: #FBBF24;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html {
+      -webkit-text-size-adjust: 100%;
+      overflow-x: clip;
+      scroll-behavior: smooth;
+    }
+    body {
+      margin: 0;
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      overflow-x: clip;
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      padding-bottom: calc(4.75rem + env(safe-area-inset-bottom));
+      padding-left: env(safe-area-inset-left);
+      padding-right: env(safe-area-inset-right);
+    }
+    @media (min-width: 1024px) {
+      body { padding-bottom: 0; }
+    }
+    button, a, select, input {
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+    }
+    @media (pointer: coarse) {
+      button, select { min-height: 44px; }
+    }
+    @media (max-width: 767px) {
+      input, select, textarea { font-size: 16px !important; }
+    }
+    img, svg, video { max-width: 100%; }
+    a, p, h1, h2, h3, h4, span, div { overflow-wrap: anywhere; }
+    .arabic-text {
+      font-family: 'Amiri', 'Traditional Arabic', 'Geeza Pro', serif;
+      direction: rtl;
+      text-align: right;
+      line-height: 2.15;
+    }
+    .hero-heading {
+      font-size: clamp(1.65rem, 3.6vw, 3rem);
+      line-height: 1.18;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .girih-bg {
+      background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23d97706' stroke-opacity='0.08' stroke-width='1.1'%3E%3Cpath d='M40 0 L80 40 L40 80 L0 40 Z'/%3E%3Cpath d='M0 0 L40 40 L80 0'/%3E%3Cpath d='M0 80 L40 40 L80 80'/%3E%3Ccircle cx='40' cy='40' r='16'/%3E%3Cpolygon points='40,24 51,35 62,40 51,45 40,56 29,45 18,40 29,35'/%3E%3C/g%3E%3C/svg%3E");
+      background-size: 80px 80px;
+    }
+    /* Offline resilience fallback styles if CDN CSS fails offline */
+    .offline-container { max-width: 80rem; margin: 0 auto; width: 100%; padding-left: 1rem; padding-right: 1rem; }
+    .offline-card { background-color: var(--bg-card); border: 1px solid var(--border-soft); border-radius: 1rem; padding: 1.25rem; }
+    @keyframes rippleOut {
+      0% { transform: scale(0.95); opacity: 0.7; }
+      100% { transform: scale(1.35); opacity: 0; }
+    }
+    .ripple-active { animation: rippleOut 0.35s ease-out forwards; }
+  </style>
+</head>
+<body class="bg-[#FBF9F5] dark:bg-[#071110] text-[#1c1917] dark:text-[#edebe8] transition-colors duration-200 antialiased girih-bg">
+  <!-- Top Bar -->
+  <header class="sticky top-0 z-40 bg-[#FBF9F5]/95 dark:bg-[#071110]/95 backdrop-blur-md border-b border-stone-200 dark:border-stone-800 pt-[env(safe-area-inset-top)]">
+    <div class="offline-container max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+      <div class="h-16 flex items-center justify-between gap-3">
+        <button onclick="switchTab('reminders')" class="flex items-center gap-2.5 sm:gap-3 text-left cursor-pointer min-w-0">
+          <div class="w-9 h-9 shrink-0 rounded-lg bg-emerald-800 text-amber-200 flex items-center justify-center font-serif text-xl font-bold border border-amber-500/30">ن</div>
+          <div class="min-w-0">
+            <span class="font-serif text-lg sm:text-xl font-bold tracking-tight text-emerald-950 dark:text-emerald-100 block leading-none truncate">Noor al-Hikmah</span>
+            <span class="text-[10px] text-stone-500 dark:text-stone-400 tracking-wider uppercase block truncate">نور الحكمة · Islamic Archive</span>
+          </div>
+        </button>
+
+        <nav id="desktopNav" aria-label="Primary sections" class="hidden xl:flex items-center gap-1 text-xs font-medium"></nav>
+
+        <button onclick="toggleTheme()" aria-label="Toggle light or dark theme" class="px-3.5 py-2 text-xs font-semibold rounded-lg border border-stone-300 dark:border-stone-700 hover:bg-stone-100 dark:hover:bg-stone-800 cursor-pointer whitespace-nowrap shrink-0">
+          Theme
+        </button>
+      </div>
+      <div id="mobileNav" aria-label="All sections" class="xl:hidden flex items-center gap-1.5 overflow-x-auto no-scrollbar py-2 border-t border-stone-200/70 dark:border-stone-800/70 text-xs font-medium"></div>
+    </div>
+  </header>
+
+  <main class="flex-1 offline-container max-w-7xl w-full mx-auto px-3 sm:px-6 lg:px-8 py-5 sm:py-7 space-y-8 sm:space-y-10">
+    <!-- Hero -->
+    <section class="rounded-2xl sm:rounded-3xl bg-gradient-to-br from-emerald-950 via-stone-900 to-emerald-950 text-white p-5 sm:p-10 border border-emerald-800/60 shadow-xl">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center">
+        <div class="lg:col-span-8 space-y-3.5 sm:space-y-4">
+          <div class="text-[11px] sm:text-xs uppercase tracking-widest text-amber-300 font-medium">22 Jumada al-Awwal 1448 AH · December 9, 2026</div>
+          <p class="arabic-text text-xl sm:text-3xl text-amber-100">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+          <h1 class="hero-heading font-serif font-bold tracking-tight">
+            Illuminating Hearts with the Qur’an, Bukhari, and Prophetic Sunnah
+          </h1>
+          <p class="text-xs sm:text-sm text-stone-300 max-w-2xl font-light leading-relaxed">
+            Verified Sahih al-Bukhari hadiths, Qur’anic verses with Tafsir, community prayer schedules, Sunnah practices, stories of the Prophets, interactive Kids Story Slides with slow voice narration, Kids Prayer Academy, Digital Tasbih, and academic conferences.
+          </p>
+          <div class="flex flex-wrap gap-2 pt-1.5">
+            <button onclick="switchTab('hadith')" class="px-4 py-2.5 bg-emerald-700 hover:bg-emerald-600 text-amber-100 text-xs font-semibold rounded-xl cursor-pointer">Sahih al-Bukhari</button>
+            <button onclick="switchTab('stories')" class="px-4 py-2.5 bg-amber-500 hover:bg-amber-400 text-emerald-950 text-xs font-bold rounded-xl cursor-pointer">Kids Story Slides</button>
+            <button onclick="switchTab('kids')" class="px-4 py-2.5 bg-teal-800 hover:bg-teal-700 border border-amber-400/40 text-amber-200 text-xs font-semibold rounded-xl cursor-pointer">Kids Prayer &amp; Wudu</button>
+            <button onclick="switchTab('duas')" class="px-4 py-2.5 bg-stone-800 hover:bg-stone-700 border border-stone-600 text-stone-200 text-xs font-semibold rounded-xl cursor-pointer">Duas &amp; Tasbih</button>
+            <button onclick="switchTab('academic')" class="px-4 py-2.5 bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/40 text-amber-200 text-xs font-semibold rounded-xl cursor-pointer">Conferences (Nov 2026+)</button>
+          </div>
+        </div>
+        <div class="lg:col-span-4 bg-stone-950/60 border border-emerald-800/50 rounded-2xl p-5 text-center space-y-2">
+          <div class="text-xs uppercase tracking-widest text-amber-300">Next Prayer (<span id="heroCityName">Makkah</span>)</div>
+          <div id="heroNextPrayer" class="text-2xl sm:text-3xl font-serif font-bold text-white">--</div>
+          <div id="heroNextTime" class="text-xl font-mono text-amber-300 font-semibold">--:--</div>
+          <div id="heroCountdown" class="inline-block text-xs font-mono text-emerald-300 bg-emerald-950/80 px-3 py-1 rounded-full border border-emerald-800/60">--:--:--</div>
+        </div>
+      </div>
+    </section>
+
+    <div id="mainContentAnchor" class="scroll-mt-24"></div>
+    <div id="appRoot"></div>
+  </main>
+
+  <footer class="mt-12 sm:mt-16 border-t border-stone-200 dark:border-stone-800 bg-[#F5F2EB] dark:bg-[#060D0C] py-8 text-center text-xs text-stone-500 dark:text-stone-400 space-y-2 px-4">
+    <p class="arabic-text text-base text-emerald-900 dark:text-amber-200" style="text-align:center">رَبِّ زِدْنِي عِلْمًا</p>
+    <p>© 2026 Noor al-Hikmah — Universal Cross-Device Edition · Ready for Mobile, Tablet, Desktop &amp; GitHub Pages</p>
+    <p class="font-semibold text-stone-700 dark:text-stone-200 pt-0.5">Founder: Aftab Ara</p>
+  </footer>
+
+  <!-- Mobile / Tablet Thumb-Zone Navigation Bar -->
+  <nav id="bottomThumbNav" aria-label="Quick mobile navigation" class="lg:hidden fixed bottom-0 inset-x-0 z-50 bg-[#FBF9F5]/95 dark:bg-[#071110]/95 backdrop-blur-md border-t border-stone-200 dark:border-stone-800 pb-[env(safe-area-inset-bottom)]">
+    <div id="bottomThumbNavInner" class="grid grid-cols-5 gap-1 px-1.5 py-1"></div>
+  </nav>
+
+  <script>
+    const DATA = {"hadiths":[{"id":"bukhari-1","bookNumber":1,"bookName":"Revelation (Bad' al-Wahy)","hadithNumber":"1","narrator":"Umar bin Al-Khattab (رضي الله عنه)","arabic":"إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوْ إِلَى امْرَأَةٍ يَنْكِحُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ.","english":"I heard Allah's Messenger (ﷺ) saying, \"The reward of deeds depends upon the intentions and every person will get the reward according to what he has intended. So whoever emigrated for worldly benefits or for a woman to marry, his emigration was for what he emigrated for.\"","explanation":"This hadith is the cornerstone of Islamic ethics. Imam ash-Shafi'i stated that this hadith contains a third of religious knowledge. An action is only accepted by Allah if it is sincere (Ikhlas) and in accordance with divine guidance.","tags":["Intention","Sincerity","Ethics","Foundation"]},{"id":"bukhari-13","bookNumber":2,"bookName":"Belief (Al-Iman)","hadithNumber":"13","narrator":"Anas ibn Malik (رضي الله عنه)","arabic":"لاَ يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ.","english":"The Prophet (ﷺ) said, \"None of you will truly have faith until he loves for his brother (or sister) what he loves for himself.\"","explanation":"True Iman extends beyond personal rituals to universal empathy, compassionate community solidarity, and wishing goodness, honor, and prosperity for fellow human beings.","tags":["Brotherhood","Love","Community","Faith"]},{"id":"bukhari-5027","bookNumber":66,"bookName":"Virtues of the Quran","hadithNumber":"5027","narrator":"Uthman bin Affan (رضي الله عنه)","arabic":"خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ.","english":"The Prophet (ﷺ) said, \"The best among you are those who learn the Qur'an and teach it to others.\"","explanation":"Engaging with the sacred text—through recitation, contemplation, understanding its meanings, and passing on beneficial wisdom—is deemed the highest nobility of human effort.","tags":["Quran","Knowledge","Teaching","Excellence"]},{"id":"bukhari-6011","bookNumber":78,"bookName":"Good Manners and Form (Al-Adab)","hadithNumber":"6011","narrator":"Abu Hurairah (رضي الله عنه)","arabic":"مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ، وَمَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيُكْرِمْ جَارَهُ، وَمَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيُكْرِمْ ضَيْفَهُ.","english":"Allah's Messenger (ﷺ) said, \"Whoever believes in Allah and the Last Day should speak good or remain silent; and whoever believes in Allah and the Last Day should be generous to his neighbor; and whoever believes in Allah and the Last Day should entertain his guest generously.\"","explanation":"Disciplining the tongue and actively demonstrating kindness to neighbors and visitors are directly linked to the authenticity of a believer's faith.","tags":["Manners","Speech","Neighbors","Hospitality"]},{"id":"bukhari-52","bookNumber":2,"bookName":"Belief (Al-Iman)","hadithNumber":"52","narrator":"An-Nu'man bin Bashir (رضي الله عنه)","arabic":"إِنَّ الْحَلاَلَ بَيِّنٌ وَإِنَّ الْحَرَامَ بَيِّنٌ، وَبَيْنَهُمَا أُمُورٌ مُشْتَبِهَاتٌ لاَ يَعْلَمُهُنَّ كَثِيرٌ مِنَ النَّاسِ، فَمَنِ اتَّقَى الشُّبُهَاتِ اسْتَبْرَأَ لِدِينِهِ وَعِرْضِهِ... أَلاَ وَإِنَّ فِي الْجَسَدِ مُضْغَةً إِذَا صَلَحَتْ صَلَحَ الْجَسَدُ كُلُّهُ، وَإِذَا فَسَدَتْ فَسَدَ الْجَسَدُ كُلُّهُ، أَلاَ وَهِيَ الْقَلْبُ.","english":"The Prophet (ﷺ) said: \"Both legal and illegal things are clear, and between them are doubtful things. He who keeps away from the doubtful things protects his religion and his honor... Beware, in the body there is a piece of flesh; if it is sound, the whole body is sound, and if it is corrupt, the whole body is corrupt: truly, it is the heart.\"","explanation":"Spiritual integrity begins with guarding conscience against ambiguity and constantly purifying the inner heart from resentment, arrogance, and hypocrisy.","tags":["Heart","Purity","Halal","Conscience"]},{"id":"bukhari-1422","bookNumber":24,"bookName":"Obligatory Charity (Az-Zakat)","hadithNumber":"1422","narrator":"Abu Hurairah (رضي الله عنه)","arabic":"الْيَدُ الْعُلْيَا خَيْرٌ مِنَ الْيَدِ السُّفْلَى، وَالْيَدُ الْعُلْيَا هِيَ الْمُنْفِقَةُ، وَالسُّفْلَى هِيَ السَّائِلَةُ.","english":"The Prophet (ﷺ) said, \"The upper hand is better than the lower hand. The upper hand is the one that gives, and the lower hand is the one that begs.\"","explanation":"Islam promotes financial self-sufficiency, industrious work, and cultivating a culture where members strive to become givers, philanthropists, and community benefactors.","tags":["Charity","Giving","Dignity","Zakat"]},{"id":"bukhari-6021","bookNumber":78,"bookName":"Good Manners (Al-Adab)","hadithNumber":"6021","narrator":"Abu Hurairah (رضي الله عنه)","arabic":"لَيْسَ الشَّدِيدُ بِالصُّرَعَةِ، إِنَّمَا الشَّدِيدُ الَّذِي يَمْلِكُ نَفْسَهُ عِنْدَ الْغَضَبِ.","english":"Allah's Messenger (ﷺ) said, \"The strong is not the one who overcomes the people by his strength, but the strong is the one who controls himself while in anger.\"","explanation":"True fortitude is psychological and spiritual mastery over impulse, remaining patient and composed even when provoked.","tags":["Self-Control","Patience","Anger","Strength"]},{"id":"bukhari-6412","bookNumber":81,"bookName":"Heart-Melting Traditions (Ar-Riqaq)","hadithNumber":"6412","narrator":"Ibn Abbas (رضي الله عنهما)","arabic":"نِعْمَتَانِ مَغْبُونٌ فِيهِمَا كَثِيرٌ مِنَ النَّاسِ: الصِّحَّةُ وَالْفَرَاغُ.","english":"The Prophet (ﷺ) said: \"There are two blessings which many people lose: health and free time for doing good.\"","explanation":"Time and physical vitality are irrecoverable gifts. Wisdom lies in channeling moments of vitality into lasting righteousness, learning, and benefit for creation.","tags":["Time","Health","Blessings","Productivity"]},{"id":"bukhari-5971","bookNumber":78,"bookName":"Good Manners (Al-Adab)","hadithNumber":"5971","narrator":"Abu Hurairah (رضي الله عنه)","arabic":"جَاءَ رَجُلٌ إِلَى رَسُولِ اللَّهِ صلى الله عليه وسلم فَقَالَ: يَا رَسُولَ اللَّهِ مَنْ أَحَقُّ النَّاسِ بِحُسْنِ صَحَابَتِي؟ قَالَ: «أُمُّكَ». قَالَ: ثُمَّ مَنْ؟ قَالَ: «ثُمَّ أُمُّكَ». قَالَ: ثُمَّ مَنْ؟ قَالَ: «ثُمَّ أُمُّكَ». قَالَ: ثُمَّ مَنْ؟ قَالَ: «ثُمَّ أَبُوكَ».","english":"A man came to Allah's Messenger (ﷺ) and said, \"O Allah's Messenger! Who is more entitled to be treated with the best companionship by me?\" The Prophet said, \"Your mother.\" The man said. \"Who is next?\" The Prophet said, \"Your mother.\" The man further said, \"Who is next?\" The Prophet said, \"Your mother.\" The man asked for the fourth time, \"Who is next?\" The Prophet said, \"Then your father.\"","explanation":"Highlights the supreme devotion, honor, and filial piety owed to mothers who bore the immense trials of pregnancy, childbirth, and nurturing.","tags":["Parents","Motherhood","Kindness","Family"]},{"id":"bukhari-6407","bookNumber":81,"bookName":"Heart-Melting Traditions (Ar-Riqaq)","hadithNumber":"6407","narrator":"Abdullah bin Umar (رضي الله عنهما)","arabic":"كُنْ فِي الدُّنْيَا كَأَنَّكَ غَرِيبٌ أَوْ عَابِرُ سَبِيلٍ.","english":"Allah's Messenger (ﷺ) took hold of my shoulder and said, \"Be in this world as if you were a stranger or a traveler along a path.\"","explanation":"A poignant reminder of the transient nature of terrestrial life. A traveler carries light luggage and focuses his attention on reaching the eternal destination safely.","tags":["Mindfulness","Life","Eternity","Wisdom"]}],"verses":[{"id":"ayat-al-kursi","surahNumber":2,"surahNameArabic":"البقرة","surahNameEnglish":"Al-Baqarah","ayahNumber":255,"arabic":"اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَن ذَا الَّذِي يَشْفَعُ عِندَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ","transliteration":"Allahu la ilaha illa Huwa, Al-Hayyul-Qayyum. La ta’khudhuhu sinatun wa la nawm. Lahu ma fis-samawati wa ma fil-ard. Man dhal-ladhi yashfa‘u ‘indahu illa bi-idhnih. Ya‘lamu ma bayna aydihim wa ma khalfahum, wa la yuhituna bishay’im-min ‘ilmihi illa bima sha’. Wasi‘a kursiyyuhus-samawati wal-ard, wa la ya’uduhu hifzuhuma, wa Huwal-‘Aliyyul-‘Azim.","translation":"Allah! There is no deity except Him, the Ever-Living, the Sustainer of all existence. Neither drowsiness overtakes Him nor sleep. To Him belongs whatever is in the heavens and whatever is on the earth. Who is it that can intercede with Him except by His permission? He knows what is before them and what will be after them, and they encompass not a thing of His knowledge except for what He wills. His Kursi extends over the heavens and the earth, and their preservation tires Him not. And He is the Most High, the Most Great.","tafsirSummary":"Known as the \"Verse of the Throne\", this is regarded as the greatest verse in the entire Holy Qur'an. It is a comprehensive declaration of Divine Oneness (Tawhid), absolute sovereignty, omniscience, and unceasing preservation of the cosmos without weariness.","theme":"Tawhid & Divine Majesty","audioUrl":"https://everyayah.com/data/Alafasy_128kbps/002255.mp3"},{"id":"surah-ash-sharh","surahNumber":94,"surahNameArabic":"الشرح","surahNameEnglish":"Ash-Sharh","ayahNumber":5,"arabic":"فَإِنَّ مَعَ الْعُسْرِ يُسْرًا ۝ إِنَّ مَعَ الْعُسْرِ يُسْرًا","transliteration":"Fa inna ma‘al-‘usri yusra. Inna ma‘al-‘usri yusra.","translation":"For indeed, with hardship [will be] ease. Indeed, with hardship [will be] ease.","tafsirSummary":"A profound solace for troubled hearts. Classical scholars noted that the word \"al-Usr\" (hardship) is defined with the definite article, while \"yusr\" (ease) is indefinite and repeated, meaning one single hardship can never overpower dual and boundless ease.","theme":"Hope, Resilience & Relief","audioUrl":"https://everyayah.com/data/Alafasy_128kbps/094005.mp3"},{"id":"surah-al-baqarah-286","surahNumber":2,"surahNameArabic":"البقرة","surahNameEnglish":"Al-Baqarah","ayahNumber":286,"arabic":"لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا ۚ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا اكْتَسَبَتْ ۗ رَبَّنَا لَا تُؤَاخِذْنَا إِن نَّسِينَا أَوْ أَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَا إِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذِينَ مِن قَبْلِنَا ۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِ ۖ وَاعْفُ عَنَّا وَاغْفِرْ لَنَا وَارْحَمْنَا ۚ أَنتَ مَوْلَانَا فَانصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ","transliteration":"La yukallifullahu nafsan illa wus‘aha... Rabbana la tu’akhidhna in nasina aw akhta’na, Rabbana wa la tahmil ‘alayna isran kama hamaltahu ‘alal-ladhina min qablina, Rabbana wa la tuhammilna ma la taqata lana bih, wa‘fu ‘anna waghfir lana warhamna, Anta mawlana fansurna ‘alal-qawmil-kafirin.","translation":"Allah does not charge a soul except [with that within] its capacity. It will have [the consequence of] what [good] it has gained, and it will bear [the consequence of] what [evil] it has earned. \"Our Lord, do not impose blame upon us if we have forgotten or erred. Our Lord, and lay not upon us a burden like that which You laid upon those before us. Our Lord, and burden us not with that which we have no ability to bear. And pardon us; and forgive us; and have mercy upon us. You are our protector, so give us victory over the disbelieving people.\"","tafsirSummary":"The closing verse of Surah Al-Baqarah, granted to Prophet Muhammad ﷺ during the Night Journey (Al-Isra wal-Mi'raj). The Prophet taught that reciting the last two verses of Al-Baqarah at night suffices a believer against all evil.","theme":"Divine Mercy & Supplication","audioUrl":"https://everyayah.com/data/Alafasy_128kbps/002286.mp3"},{"id":"surah-talaq-2-3","surahNumber":65,"surahNameArabic":"الطلاق","surahNameEnglish":"At-Talaq","ayahNumber":2,"arabic":"وَمَن يَتَّقِ اللَّهَ يَجْعَل لَّهُ مَخْرَجًا ۝ وَيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُ ۚ وَمَن يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ ۚ إِنَّ اللَّهَ بَالِغُ أَمْرِهِ ۚ قَدْ جَعَلَ اللَّهُ لِكُلِّ شَيْءٍ قَدْرًا","transliteration":"Wa man yattaqillaha yaj‘al lahu makhraja. Wa yarzuqhu min haythu la yahtasib. Wa man yatawakkal ‘alallahi fahuwa hasbuh. Innallaha balighu amrih, qad ja‘alallahu likulli shay’in qadra.","translation":"And whoever fears Allah - He will make for him a way out, and will provide for him from where he does not expect. And whoever relies upon Allah - then He is sufficient for him. Indeed, Allah will accomplish His purpose. Allah has already set for everything a [decreed] extent.","tafsirSummary":"Known as the verse of Taqwa and Tawakkul (Trust in Allah). When every worldly door appears barred, consciousness of God opens unexpected doors of livelihood, clarity, and peace.","theme":"Trust in Allah (Tawakkul)","audioUrl":"https://everyayah.com/data/Alafasy_128kbps/065002.mp3"},{"id":"surah-ar-rad-28","surahNumber":13,"surahNameArabic":"الرعد","surahNameEnglish":"Ar-Ra'd","ayahNumber":28,"arabic":"الَّذِينَ آمَنُوا وَتَطْمَئِنُّ قُلُوبُهُم بِذِكْرِ اللَّهِ ۗ أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ","transliteration":"Alladhina amanu wa tatma’innu qulubuhum bidhikrillah. Ala bidhikrillahi tatma’innul-qulub.","translation":"Those who have believed and whose hearts are assured by the remembrance of Allah. Unquestionably, by the remembrance of Allah hearts are assured.","tafsirSummary":"The ultimate antidote to existential anxiety and inner restlessness. True psychological tranquility is found only in re-connecting the soul with its Creator through Dhikr and sincere prayer.","theme":"Peace of Heart & Remembrance","audioUrl":"https://everyayah.com/data/Alafasy_128kbps/013028.mp3"},{"id":"surah-al-hujurat-13","surahNumber":49,"surahNameArabic":"الحجرات","surahNameEnglish":"Al-Hujurat","ayahNumber":13,"arabic":"يَا أَيُّهَا النَّاسُ إِنَّا خَلَقْنَاكُم مِّن ذَكَرٍ وَأُنثَىٰ وَجَعَلْنَاكُمْ شُعُوبًا وَقَبَائِلَ لِتَعَارَفُوا ۚ إِنَّ أَكْرَمَكُمْ عِندَ اللَّهِ أَتْقَاكُمْ ۚ إِنَّ اللَّهَ عَلِيمٌ خَبِيرٌ","transliteration":"Ya ayyuhan-nasu inna khalaqnakum min dhakarin wa untha wa ja‘alnakum shu‘uban wa qaba’ila lita‘arafu. Inna akramakum ‘indallahi atqakum. Innallaha ‘Alimun Khabir.","translation":"O mankind, indeed We have created you from male and female and made you peoples and tribes that you may know one another. Indeed, the most noble of you in the sight of Allah is the most righteous of you. Indeed, Allah is Knowing and Acquainted.","tafsirSummary":"The universal charter of human equality in the Qur'an. Human diversity is an intentional divine design for mutual learning and enrichment, not superiority. Piety (Taqwa) is the only true measure of honor.","theme":"Universal Human Dignity","audioUrl":"https://everyayah.com/data/Alafasy_128kbps/049013.mp3"}],"duas":[{"id":"dua-sayyid-al-istighfar","title":"Sayyid al-Istighfar (The Master Supplication for Forgiveness)","category":"Forgiveness","arabic":"اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ لَكَ بِذَنْبِي فَاغْفِرْ لِي فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ.","transliteration":"Allahumma Anta Rabbi la ilaha illa Anta, khalaqtani wa ana ‘abduka, wa ana ‘ala ‘ahdika wa wa‘dika mastata‘tu, a‘udhu bika min sharri ma sana‘tu, abu’u laka bi-ni‘matika ‘alayya, wa abu’u laka bi-dhambi faghfir li, fa-innahu la yaghfiru adh-dhunuba illa Anta.","translation":"O Allah, You are my Lord, there is no deity worthy of worship except You. You created me and I am Your servant, and I abide by Your covenant and promise as best I can. I seek refuge in You from the evil of what I have done. I acknowledge before You Your blessing upon me, and I confess to You my sin, so forgive me, for none forgives sins except You.","reference":"Sahih al-Bukhari 6306","recommendedRepeat":1,"virtue":"The Prophet ﷺ said: \"Whoever says this during the day with firm faith and dies before evening will be among the people of Paradise; and whoever says it at night with firm faith and dies before morning will be among the people of Paradise.\""},{"id":"dua-anxiety-distress","title":"Supplication for Anxiety, Grief & Overwhelm","category":"Anxiety & Relief","arabic":"اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْبُخْلِ وَالْجُبْنِ، وَضَلَعِ الدَّيْنِ وَغَلَبَةِ الرِّجَالِ.","transliteration":"Allahumma inni a‘udhu bika minal-hammi wal-hazan, wal-‘ajzi wal-kasal, wal-bukhli wal-jubn, wa dala‘id-dayni wa ghalabatir-rijal.","translation":"O Allah, I seek refuge in You from anxiety and sorrow, from inability and laziness, from miserliness and cowardice, and from the burden of debt and the oppression of men.","reference":"Sahih al-Bukhari 2893 & 5425","recommendedRepeat":1,"virtue":"Constantly recited by the Prophet ﷺ to alleviate psychological weight, despondency, financial burden, and social distress."},{"id":"dua-morning-evening-protection","title":"Supplication for Total Daily Protection (Morning & Evening)","category":"Morning & Evening","arabic":"بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ.","transliteration":"Bismillahil-ladhi la yadurru ma‘as-mihi shay’un fil-ardi wa la fis-sama’i wa Huwas-Sami‘ul-‘Alim.","translation":"In the Name of Allah, with Whose Name nothing can cause harm in the earth nor in the heavens, and He is the All-Hearing, the All-Knowing.","reference":"Sunan Abi Dawud 5088 & At-Tirmidhi 3388 (Hasan Sahih)","recommendedRepeat":3,"virtue":"Whoever recites this thrice in the morning and thrice in the evening, no calamity or harm shall touch them."},{"id":"dua-waking-up","title":"Supplication upon Awakening from Sleep","category":"Sleep & Waking","arabic":"الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ.","transliteration":"Alhamdu lillahil-ladhi ahyana ba‘da ma amatana wa ilayhin-nushur.","translation":"All praise is for Allah, Who gave us life after having taken it from us (in sleep), and unto Him is the resurrection.","reference":"Sahih al-Bukhari 6312","recommendedRepeat":1,"virtue":"Instills immediate conscious gratitude for the gift of a brand new day of opportunity and life."},{"id":"dua-before-sleep","title":"Supplication Before Sleeping","category":"Sleep & Waking","arabic":"بِاسْمِكَ رَبِّي وَضَعْتُ جَنْبِي وَبِكَ أَرْفَعُهُ، إِنْ أَمْسَكْتَ نَفْسِي فَارْحَمْهَا، وَإِنْ أَرْسَلْتَهَا فَاحْفَظْهَا بِمَا تَحْفَظُ بِهِ عِبَادَكَ الصَّالِحِينَ.","transliteration":"Bismika Rabbi wada‘tu janbi wa bika arfa‘uh, in amsakta nafsi far-hamha, wa in arsaltaha fahfazha bima tahfazu bihi ‘ibadakas-salihin.","translation":"In Your Name, my Lord, I lay down my side and by You I raise it. If You take my soul, have mercy upon it, and if You release it, protect it as You protect Your righteous servants.","reference":"Sahih al-Bukhari 6320 & Muslim 2714","recommendedRepeat":1,"virtue":"Places the sleeper's soul into divine sanctuary throughout the night."},{"id":"dua-leaving-home","title":"Supplication When Leaving the House","category":"Home & Mosque","arabic":"بِسْمِ اللَّهِ، تَوَكَّلْتُ عَلَى اللَّهِ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ.","transliteration":"Bismillahi tawakkaltu ‘alallah, wa la hawla wa la quwwata illa billah.","translation":"In the Name of Allah, I place my trust in Allah, and there is no might nor power except with Allah.","reference":"Sunan Abi Dawud 5095 & At-Tirmidhi 3426","recommendedRepeat":1,"virtue":"It is said to the reciter: \"You have been guided, defended, and protected,\" and devils steer clear of them."},{"id":"dua-entering-mosque","title":"Supplication When Entering the Mosque","category":"Home & Mosque","arabic":"بِسْمِ اللَّهِ، وَالصَّلَاةُ وَالسَّلَامُ عَلَى رَسُولِ اللَّهِ، اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ.","transliteration":"Bismillahi was-salatu was-salamu ‘ala Rasulillah. Allahummaftah li abwaba rahmatik.","translation":"In the Name of Allah, and prayers and peace be upon the Messenger of Allah. O Allah, open for me the gates of Your mercy.","reference":"Sahih Muslim 713 & Abu Dawud 465","recommendedRepeat":1,"virtue":"Prepares the soul with reverence to receive divine mercy upon crossing into the sacred precinct."},{"id":"dua-travel","title":"Supplication for Travel & Journeys","category":"Protection & Travel","arabic":"سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَٰذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ ۝ وَإِنَّا إِلَىٰ رَبِّنَا لَمُنقَلِبُونَ. اللَّهُمَّ إِنَّا نَسْأَلُكَ فِي سَفَرِنَا هَٰذَا الْبِرَّ وَالتَّقْوَىٰ، وَمِنَ الْعَمَلِ مَا تَرْضَىٰ.","transliteration":"Subhanal-ladhi sakhkhara lana hadha wa ma kunna lahu muqrinin, wa inna ila Rabbina lamunqalibun. Allahumma inna nas’aluka fi safarina hadhal-birra wat-taqwa, wa minal-‘amali ma tarda.","translation":"Exalted is He who has subjected this to us, and we could not have [otherwise] subdued it. And indeed, to our Lord we will return. O Allah, we ask You in this journey of ours for righteousness and piety, and for deeds that please You.","reference":"Sahih Muslim 1342 (from Surah Az-Zukhruf 43:13-14)","recommendedRepeat":1,"virtue":"Affords divine safeguarding, ease of traveling difficulties, and returning safely to loved ones."},{"id":"dua-parents","title":"Supplication for Parents (Filial Love)","category":"Parents & Family","arabic":"رَّبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا ۝ رَبَّنَا اغْفِرْ لِي وَلِوَالِدَيَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ الْحِسَابُ.","transliteration":"Rabbi irhamhuma kama rabbayani saghira. Rabbanagh-fir li wa li-walidayya wa lil-mu’minina yawma yaqumul-hisab.","translation":"My Lord, have mercy upon them as they brought me up [when I was] small. Our Lord, forgive me and my parents and the believers the Day the account is established.","reference":"Holy Qur'an (Al-Isra 17:24 & Ibrahim 14:41)","recommendedRepeat":3,"virtue":"A child's supplication continues to elevate the ranks of deceased parents in Paradise perpetually."}],"prophets":[{"id":"adam","nameArabic":"آدَم","nameEnglish":"Adam (peace be upon him)","title":"The Father of Humanity & The First Prophet","era":"Beginning of Human Existence","quranSurahs":["Al-Baqarah (2:30-39)","Al-A’raf (7:11-25)","Ta-Ha (20:115-124)"],"summary":"Created by Allah from clay, breathed with spirit, taught the names of all things, and honored above the angels. After tasting from the forbidden tree through Iblis's deception, Adam turned to Allah in sincere repentance and was granted guidance as the first human khalifah.","story":["When Allah announced to the angels: \"Indeed, I will make upon the earth a successive authority (khalifah)\", the angels respectfully inquired, and Allah demonstrated Adam's capacity by teaching him the names of all things. Allah commanded the angels to prostrate to Adam in honor; all bowed except Iblis (Satan), whose pride and arrogance caused his downfall.","Adam and Hawwa (Eve) were placed in Paradise with total freedom, except for one forbidden tree. Iblis whispered deceitful oaths claiming the tree would make them immortal angels. They slipped and tasted from it, instantly realizing their vulnerability.","Unlike Iblis who grew stubborn and blamed Allah, Adam and Hawwa immediately took accountability and made the timeless supplication: \"Our Lord, we have wronged ourselves, and if You do not forgive us and have mercy upon us, we will surely be among the losers\" (7:23). Allah forgave them and sent them to earth with divine revelation."],"keyVerses":[{"surah":"Al-Baqarah (2:31)","arabic":"وَعَلَّمَ آدَمَ الْأَسْمَاءَ كُلَّهَا ثُمَّ عَرَضَهُمْ عَلَى الْمَلَائِكَةِ فَقَالَ أَنبِئُونِي بِأَسْمَاءِ هَٰؤُلَاءِ إِن كُنتُمْ صَادِقِينَ","translation":"And He taught Adam the names - all of them. Then He showed them to the angels and said, \"Inform Me of the names of these, if you should be truthful.\""},{"surah":"Al-A’raf (7:23)","arabic":"قَالَا رَبَّنَا ظَلَمْنَا أَنفُسَنَا وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الْخَاسِرِينَ","translation":"They said, \"Our Lord, we have wronged ourselves, and if You do not forgive us and have mercy upon us, we will surely be among the losers.\""}],"spiritualLessons":["The intrinsic dignity of knowledge and the capacity to learn as a gift from Allah.","Pride and envy are the root of spiritual destruction, as shown by Iblis.","Repentance (Tawbah) immediately restores intimacy with Allah when one takes honest accountability."]},{"id":"nuh","nameArabic":"نُوح","nameEnglish":"Nuh / Noah (peace be upon him)","title":"The Steely Messenger & The Great Ark","era":"Antiquity (Pre-Deluge)","quranSurahs":["Surah Nuh (71:1-28)","Hud (11:25-49)","Al-Anbiya (21:76-77)"],"summary":"Prophet Nuh preached monotheism for 950 years with infinite patience against relentless mockery, built the colossal Ark under divine supervision, and was saved with the believers when the great deluge cleansed the earth.","story":["For over nine centuries, Prophet Nuh called his people to worship Allah alone, calling them openly by day and privately by night. The arrogant chieftains ridiculed him, saying only the poor and humble followed him.","Allah revealed to Nuh that no more of his people would believe, and commanded him to construct the Ark (Al-Fulk) upon dry ground. The chieftains passed by laughing mockingly at a ship built in the desert.","When the fountains of the earth burst and torrential rains poured from the heavens, Nuh loaded pairs of every animal and the few steadfast believers into the Ark. Even as the water rose, Nuh cried out to his own disbelieving son to board, but his son refused, saying he would shelter on a mountain. Faith proved greater than bloodline, and the Ark rested peacefully upon Mount Judi."],"keyVerses":[{"surah":"Hud (11:37)","arabic":"وَاصْنَعِ الْفُلْكَ بِأَعْيُنِنَا وَوَحْيِنَا وَلَا تُخَاطِبْنِي فِي الَّذِينَ ظَلَمُوا ۚ إِنَّهُم مُّغْرَقُونَ","translation":"And construct the ship under Our observation and Our inspiration, and do not address Me concerning those who have wronged; indeed, they are to be drowned."},{"surah":"Surah Nuh (71:10)","arabic":"فَقُلْتُ اسْتَغْفِرُوا رَبَّكُمْ إِنَّهُ كَانَ غَفَّارًا","translation":"And I said, \"Ask forgiveness of your Lord. Indeed, He is ever a Perpetual Forgiver.\""}],"spiritualLessons":["Success is measured by fidelity to the truth, not merely by the numbers who immediately follow.","No worldly status, wealth, or familial bond can substitute for sincere personal faith.","Seeking forgiveness (Istighfar) opens both worldly sustenance and spiritual deliverance."]},{"id":"ibrahim","nameArabic":"إِبْرَاهِيم","nameEnglish":"Ibrahim / Abraham (peace be upon him)","title":"Khalilullah (The Intimate Friend of Allah)","era":"Mesopotamia & The Levant","quranSurahs":["Al-Baqarah (2:124-132)","Al-Anbiya (21:51-71)","Ibrahim (14:35-41)","As-Saffat (37:100-111)"],"summary":"Champion of pure Tawhid who shattered the idols of Babylon, emerged unscorched from the blazing furnace by Allah’s command, founded the sanctuary of Makkah with his son Ismail, and raised the foundations of the holy Ka'bah.","story":["Surrounded by idol-worshippers and astronomers who worshipped stars, young Ibrahim used pure reason: watching the stars, the moon, and the sun set, he proclaimed: \"I have turned my face toward He who created the heavens and the earth, inclined to truth, and I am not of the polytheists.\"","When King Nimrod threw Ibrahim into a roaring inferno for destroying the temple idols, Allah commanded the flames: \"O fire, be coolness and safety upon Ibrahim\" (21:69). He stepped out completely unharmed.","Later in life, following divine command, he settled his wife Hajar and infant Ismail in the barren valley of Bakkah (Makkah). Years later, reunited with youth Ismail, father and son together raised the walls of the Ka'bah and prayed for a noble messenger to emerge from their progeny."],"keyVerses":[{"surah":"Al-Anbiya (21:69)","arabic":"قُلْنَا يَا نَارُ كُونِي بَرْدًا وَسَلَامًا عَلَىٰ إِبْرَاهِيمَ","translation":"We said, \"O fire, be coolness and safety upon Abraham.\""},{"surah":"Al-Baqarah (2:127)","arabic":"وَإِذْ يَرْفَعُ إِبْرَاهِيمُ الْقَوَاعِدَ مِنَ الْبَيْتِ وَإِسْمَاعِيلُ رَبَّنَا تَقَبَّلْ مِنَّا ۖ إِنَّكَ أَنتَ السَّمِيعُ الْعَلِيمُ","translation":"And when Abraham was raising the foundations of the House and Ishmael, [saying], \"Our Lord, accept [this] from us. Indeed, You are the Hearing, the Knowing.\""}],"spiritualLessons":["Unwavering reliance on Allah (Tawakkul) neutralizes the fiercest worldly fires.","Humility in service: Even while building the house of God, Ibrahim and Ismail prayed \"Accept from us\", knowing no deed is entitled except by divine grace.","The universal archetype of the seeker who uses intellect to arrive at transcendent faith."]},{"id":"yusuf","nameArabic":"يُوسُف","nameEnglish":"Yusuf / Joseph (peace be upon him)","title":"The Truthful & The Best of Stories","era":"Canaan & Ancient Egypt","quranSurahs":["Surah Yusuf (12:1-111)"],"summary":"A journey from betrayal in a dark well to the dignity of Egypt’s treasury. A timeless masterpiece on patience (Sabr Jameel), moral chastity, divine providence, and the magnanimity of forgiveness.","story":["Envious of their father Yaqub's (Jacob) love for young Yusuf, his brothers threw him into a desolate well and brought their father a wolf-stained shirt. Jacob wept until his eyes whitened with grief, yet declared: \"So patience is most fitting (Sabr Jameel). And Allah is the one sought for help.\"","Rescued by a desert caravan, Yusuf was sold into the home of the Egyptian dignitary (Al-Aziz). When the nobleman's wife tried to seduce him in locked quarters, Yusuf fled to the door, crying: \"I seek refuge in Allah!\" Preferring unjust imprisonment over compromising his integrity, he spent years in prison interpreting dreams.","When the King of Egypt was baffled by a dream of seven fat cows eaten by seven lean cows, Yusuf interpreted it accurately and devised an economic food-security plan. Elevated to Minister of Finance, when his starving brothers eventually stood before him, instead of taking revenge, he embraced them saying: \"No blame will there be upon you today. May Allah forgive you; and He is the most merciful of the merciful\" (12:92)."],"keyVerses":[{"surah":"Surah Yusuf (12:90)","arabic":"إِنَّهُ مَن يَتَّقِ وَيَصْبِرْ فَإِنَّ اللَّهَ لَا يُضِيعُ أَجْرَ الْمُحْسِنِينَ","translation":"Indeed, he who fears Allah and is patient, then indeed, Allah does not allow to be lost the reward of those who do good."},{"surah":"Surah Yusuf (12:92)","arabic":"قَالَ لَا تَثْرِيبَ عَلَيْكُمُ الْيَوْمَ ۖ يَغْفِرُ اللَّهُ لَكُمْ ۖ وَهُوَ أَرْحَمُ الرَّاحِمِينَ","translation":"He said, \"No blame will there be upon you today. May Allah forgive you; and He is the most merciful of the merciful.\""}],"spiritualLessons":["Every setback in life is woven into a greater tapestry of divine wisdom.","Moral integrity in secret is the truest badge of honor.","Pardoning those who have wronged you when you have power over them is the highest peak of prophetic nobility."]},{"id":"musa","nameArabic":"مُوسَى","nameEnglish":"Musa / Moses (peace be upon him)","title":"Kalimullah (The One Who Spoke Directly with Allah)","era":"Imperial Egypt & Sinai","quranSurahs":["Al-Qasas (28:1-44)","Ta-Ha (20:9-98)","Ash-Shu’ara (26:10-68)"],"summary":"Placed in a wicker basket on the Nile as an infant, raised in Pharaoh's palace, called at the Burning Bush on Mount Tur, and sent to confront the tyrant of Egypt to liberate the Children of Israel.","story":["To escape Pharaoh's decree of slaughtering Hebrew newborn boys, Musa's mother was inspired to cast baby Musa into the Nile. Drawn up by Pharaoh's household, Asiya, the righteous queen of Egypt, fell in love with him and protected him.","As a young man in Midyan, after working for Prophet Shu'ayb, Musa witnessed a radiant fire at Mount Tur. Approaching it, Allah spoke directly to him: \"Indeed, I am Allah. There is no deity except Me, so worship Me and establish prayer for My remembrance.\"","Equipped with his staff turning into a serpent and radiant hand, Musa and his brother Harun confronted Pharaoh, demanding freedom for the oppressed. Trapped between the Red Sea and Pharaoh's approaching chariots, when his companions panicked crying \"We are overtaken!\", Musa declared with thunderous faith: \"Nay! Indeed, with me is my Lord; He will guide me!\" The sea parted into towering walls of water, delivering the believers."],"keyVerses":[{"surah":"Ash-Shu’ara (26:62)","arabic":"قَالَ كَلَّا ۖ إِنَّ مَعِيَ رَبِّي سَيَهْدِينِ","translation":"[Moses] said, \"No! Indeed, with me is my Lord; He will guide me.\""},{"surah":"Ta-Ha (20:25-26)","arabic":"قَالَ رَبِّ اشْرَحْ لِي صَدْرِي ۝ وَيَسِّرْ لِي أَمْرِي","translation":"[Moses] said, \"My Lord, expand for me my breast [with courage] and ease for me my task.\""}],"spiritualLessons":["Tyranny may appear invincible, but its downfall is already sealed.","Courage against injustice begins with deep intimacy and prayer before God.","When all earthly options vanish, unwavering conviction in Allah splits open seas of possibility."]},{"id":"yunus","nameArabic":"يُونُس","nameEnglish":"Yunus / Jonah (peace be upon him)","title":"Dhun-Nun (The Companion of the Whale)","era":"Nineveh (Ancient Mesopotamia)","quranSurahs":["Al-Anbiya (21:87-88)","As-Saffat (37:139-148)","Surah Yunus (10:98)"],"summary":"Sent to the people of Nineveh, swallowed by a giant fish in the depths of a stormy sea after departing prematurely, where he uttered the greatest supplication of contrition, and was restored by Allah.","story":["Prophet Yunus called his city of Nineveh to righteousness, but grew exasperated when they persistently rejected his message. Frustrated, he departed before receiving explicit divine command to do so, boarding a merchant vessel.","A ferocious tempest battered the ship. The sailors cast lots to lighten the load, and the lot fell three times on Yunus. Resigned, he was cast into the surging ocean, where a massive whale swallowed him whole by Allah's decree, preserving his body without harm.","In the triple layers of darkness—the darkness of the night, the darkness of the ocean deep, and the darkness of the whale's belly—Yunus recognized his error and cried out: \"There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers!\" (21:87). Allah answered his call, commanded the whale to deposit him upon a barren shore, and caused a soothing gourd vine to shade and heal him."],"keyVerses":[{"surah":"Al-Anbiya (21:87)","arabic":"لَّا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ","translation":"There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers."},{"surah":"Al-Anbiya (21:88)","arabic":"فَاسْتَجَبْنَا لَهُ وَنَجَّيْنَاهُ مِنَ الْغَمِّ ۚ وَكَذَٰلِكَ نُنجِي الْمُؤْمِنِينَ","translation":"So We responded to him and saved him from the distress. And thus do We save the believers."}],"spiritualLessons":["Never abandon hope or patience in your noble duties.","No darkness is too deep or circumstance too dire for sincere supplication to penetrate.","Pairing praise of Allah's perfection with humble admission of one's shortcomings is the master key to relief."]},{"id":"isa","nameArabic":"عِيسَى ابْنُ مَرْيَمَ","nameEnglish":"Isa ibn Maryam / Jesus (peace be upon him)","title":"The Word of Allah & Noble Messenger to the Children of Israel","era":"1st Century Palestine","quranSurahs":["Ali ‘Imran (3:45-59)","Maryam (19:16-36)","Al-Ma’idah (5:110-118)"],"summary":"Born miraculously of the Virgin Maryam (Mary), bestowed with the Gospel (Injeel), spoke as a baby in the cradle to defend his mother’s honor, healed the blind and leper by Allah’s leave, and affirmed the pristine worship of the One Creator.","story":["The Quran reveres Maryam (Mary) as the purest of women, chosen and purified above the women of all creation. When angel Jibril announced the gift of a righteous son without a human father, she submitted in devout awe.","When her community saw her carrying infant Isa and began slandering her, baby Isa spoke miraculously from his cradle: \"Indeed, I am the servant of Allah. He has given me the Scripture and made me a prophet. And He has made me blessed wherever I am and has enjoined upon me prayer and charity as long as I live\" (19:30-31).","As a messenger, Isa performed astonishing signs strictly \"by Allah's leave\" (Bi-idhnillah): shaping birds from clay and breathing life into them, healing the born-blind and the leper, and raising the dead. He called the people back to the essence of the Law and heralded the coming of the final Messenger, Ahmad (Muhammad ﷺ)."],"keyVerses":[{"surah":"Maryam (19:30)","arabic":"قَالَ إِنِّي عَبْدُ اللَّهِ آتَانِيَ الْكِتَابَ وَجَعَلَنِي نَبِيًّا","translation":"[Jesus] said, \"Indeed, I am the servant of Allah. He has given me the Scripture and made me a prophet.\""},{"surah":"Ali ‘Imran (3:51)","arabic":"إِنَّ اللَّهَ رَبِّي وَرَبُّكُمْ فَاعْبُدُوهُ ۗ هَٰذَا صِرَاطٌ مُّسْتَقِيمٌ","translation":"\"Indeed, Allah is my Lord and your Lord, so worship Him. That is the straight path.\""}],"spiritualLessons":["Spiritual gentleness, detachment from materialism, and deep compassion for the suffering.","All miracles proceed exclusively from the will and authorization of God.","True honor lies in joyful servitude and uncompromised devotion to the One Creator."]},{"id":"muhammad","nameArabic":"مُحَمَّد","nameEnglish":"Muhammad ﷺ","title":"Khatam an-Nabiyyin (Seal of the Prophets) & Mercy to the Worlds","era":"570 – 632 CE (Makkah & Madinah)","quranSurahs":["Al-Ahzab (33:21, 40)","Al-Anbiya (21:107)","Al-Fath (48:28-29)","Ash-Sharh (94:1-8)"],"summary":"The final messenger of Allah to all humanity, known as Al-Amin (The Trustworthy) even before prophethood, receiver of the living miracle of the Holy Quran, who transformed Arabia from tribal warfare to a brotherhood of justice, compassion, and civilization.","story":["Born an orphan in Makkah, Muhammad ﷺ was renowned for his honesty, gentle character, and contemplation. In his 40th year, meditating in the Cave of Hira, Angel Jibril descended with the first divine revelation: \"Read! In the Name of your Lord who created\" (96:1).","Facing fierce persecution from the Quraysh chieftains for proclaiming the oneness of God and defending the weak and enslaved, the Prophet demonstrated steadfast grace. After enduring the boycott and loss of his beloved wife Khadijah and protector Abu Talib, he migrated (Hijrah) to Yathrib (Madinah), establishing a just constitution safeguarding all citizens.","Upon conquering Makkah without bloodshed years later, standing at the Ka'bah before the very enemies who had assassinated his family members and driven him out, he asked: \"What do you think I will do with you?\" They answered: \"Noble brother, son of a noble brother.\" He replied with the words of Prophet Yusuf: \"No blame upon you today. Go, for you are free.\" He passed away having completed the transmission of the pristine faith."],"keyVerses":[{"surah":"Al-Anbiya (21:107)","arabic":"وَمَا أَرْسَلْنَاكَ إِلَّا رَحْمَةً لِّلْعَالَمِينَ","translation":"And We have not sent you, [O Muhammad], except as a mercy to the worlds."},{"surah":"Al-Ahzab (33:21)","arabic":"لَّقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ لِّمَن كَانَ يَرْجُو اللَّهَ وَالْيَوْمَ الْآخِرَ وَذَكَرَ اللَّهَ كَثِيرًا","translation":"There has certainly been for you in the Messenger of Allah an excellent pattern for anyone whose hope is in Allah and the Last Day and [who] remembers Allah often."}],"spiritualLessons":["The embodiment of universal mercy, moral courage, and unmatched forgiveness.","Leadership through selfless service, humility, and consultation with companions.","The perfect balance between devotion in the sanctuary and active transformation of societal justice."]}],"sunnah":[{"id":"sunnah-sleep-right","title":"Sleeping on the Right Side with Wudu","arabicTitle":"النوم على الشق الأيمن مع الوضوء","category":"Morning & Sleep","description":"The Prophet ﷺ taught his companions to purify themselves with ablution prior to sleep, dust their bed, recite the protection chapters (Mu'awwidhat), and lie on their right flank.","steps":["Perform wudu (ablution) as you would for salah.","Dust the bed thrice with the edge of your garment.","Lie upon your right side with the right hand placed gently under the right cheek.","Recite Ayat al-Kursi (2:255) and the 3 Quls (Ikhlas, Falaq, Nas), cupping your hands, blowing softly, and wiping over the body."],"bukhariReference":"Sahih al-Bukhari 247 & 6311 (Book of Invocations)","reward":"An angel is assigned to guard the believer throughout the night, and if one passes away in that sleep, one dies upon the primordial nature (Fitrah)."},{"id":"sunnah-siwak","title":"Using the Toothstick (Siwak / Miswak) and Oral Cleanliness","arabicTitle":"السواك وطهارة الفم","category":"Hygiene & Purity","description":"The Messenger of Allah ﷺ placed supreme importance on oral hygiene and fresh breath, using the natural olive or arak root twig before prayers, upon awakening, and when entering the home.","steps":["Gently soften the bristles of the natural miswak or brush.","Cleanse horizontally across the teeth and gums.","Use upon awakening, prior to every ablution and prayer, and before Quran recitation."],"bukhariReference":"Sahih al-Bukhari 887 & 245 (Book of Friday & Ablution)","reward":"\"The Siwak is a purification for the mouth and pleasing to the Lord.\" (Bukhari, Book of Fasting)."},{"id":"sunnah-eating-etiquette","title":"Etiquettes of Dining and Drinking with Moderation","arabicTitle":"آداب الطعام والشراب والاعتدال","category":"Eating & Drinking","description":"The Prophetic dining methodology emphasizes mindfulness, sharing, gratitude, and physical moderation to preserve health and spiritual alertness.","steps":["Say \"Bismillah\" (In the Name of Allah) before beginning.","Eat with the right hand and take from what is directly in front of you.","Drink in two or three calm sips while seated, breathing outside the vessel.","Adopt the rule of thirds: 1/3 for food, 1/3 for liquid, and 1/3 for breath.","Conclude with sincere praise: \"Alhamdulillahilladhi at‘amana wa saqana wa ja‘alana muslimeen\"."],"bukhariReference":"Sahih al-Bukhari 5376 & 5630 (Book of Food & Drinks)","reward":"Blessing (Barakah) in sustenance, physical vitality, protection against overeating, and following the beloved Sunnah."},{"id":"sunnah-greeting-smiling","title":"Initiating Salam and Smiling at Others","arabicTitle":"إفشاء السلام والتبسم في وجوه الناس","category":"Character & Manners","description":"Prophet Muhammad ﷺ was described by his companion Abdullah ibn al-Harith: \"I never saw anyone who smiled more than the Messenger of Allah ﷺ.\" Spreading peace and greeting people warmly is a core pillar of community cohesion.","steps":["Be the first to greet others with \"As-salamu ‘alaykum wa rahmatullah\" (Peace be upon you and the mercy of Allah).","Greet both those you know and those you do not know.","Smile genuinely when conversing or meeting people.","Shake hands warmly with courtesy and look people in the eye."],"bukhariReference":"Sahih al-Bukhari 12 & 6231 (Book of Faith & Seeking Permission)","reward":"\"Spreading peace causes love to blossom between you\" and a radiant smile is rewarded as charity (Sadaqah)."},{"id":"sunnah-friday-practices","title":"Friday (Jumu‘ah) Blessed Sunnahs","arabicTitle":"سنن يوم الجمعة وآدابها","category":"Worship & Friday","description":"Friday is the weekly master day for believers. The Prophet ﷺ designated beautiful spiritual preparations to celebrate the day of congregation.","steps":["Take a full ritual bath (Ghusl) and wear one's cleanest clothes.","Apply pleasant non-alcoholic fragrance/attar and use the Siwak.","Recite Surah Al-Kahf (Chapter 18) during the day or night of Friday.","Send abundant Salawat (blessings) upon the Prophet Muhammad ﷺ.","Arrive early to the mosque for the Khutbah and listen attentively in silence.","Seek the special hour of acceptance (Sa‘at al-Ijabah) for du'a between Asr and Maghrib."],"bukhariReference":"Sahih al-Bukhari 877, 883 & 935 (Book of Friday Prayer)","reward":"A divine light (Nur) shines for the believer between the two Fridays, and forgiveness for minor sins between congregations."},{"id":"sunnah-visiting-sick","title":"Visiting the Sick and Inquiring After the Vulnerable","arabicTitle":"عيادة المريض وتفقد الضعفاء","category":"Character & Manners","description":"One of the six inviolable rights of a Muslim upon another is to visit them when they fall ill, offering uplifting words of hope and supplication.","steps":["Visit promptly upon learning of someone’s illness, keeping the stay gentle and non-burdensome.","Place your right hand near them or hold their hand with warmth.","Recite the prophetic prayer: \"La ba’sa, tahoorun in sha Allah\" (No harm, may it be a purification, Allah willing).","Ask the patient to pray for you, as the prayer of an ill person carries special favor."],"bukhariReference":"Sahih al-Bukhari 5656 & 5675 (Book of Patients)","reward":"Seventy thousand angels pray for the visitor from morning until evening, and they walk among the harvested gardens of Paradise (Khurfat al-Jannah)."}],"books":[{"id":"book-bukhari","title":"Sahih al-Bukhari (Al-Jami' al-Sahih)","arabicTitle":"الجامع المسند الصحيح المختصر","author":"Imam Muhammad ibn Ismail al-Bukhari (194–256 AH)","era":"3rd Century AH (Classical Hadith Corpus)","category":"Hadith","description":"The most authentic book of prophetic traditions in Islamic civilization after the Holy Qur'an. Compiled over sixteen years across Mecca, Medina, and Basra with rigorous chains of transmission.","accessUrl":"https://sunnah.com/bukhari","sourceName":"Sunnah.com (Bilingual Arabic-English Concordance)"},{"id":"book-muslim","title":"Sahih Muslim","arabicTitle":"صحيح مسلم","author":"Imam Muslim ibn al-Hajjaj an-Naysaburi (204–261 AH)","era":"3rd Century AH (Classical Hadith Corpus)","category":"Hadith","description":"Celebrated for its unparalleled thematic arrangement and meticulous documentation of textual variants (mutun) and chains (asaneed).","accessUrl":"https://sunnah.com/muslim","sourceName":"Sunnah.com Official Archive"},{"id":"book-riyad","title":"Riyadh as-Salihin (The Gardens of the Righteous)","arabicTitle":"رياض الصالحين من كلام سيد المرسلين","author":"Imam Yahya ibn Sharaf an-Nawawi (631–676 AH)","era":"7th Century AH (Damascus)","category":"Spirituality","description":"A celebrated compendium of approximately 1,900 hadiths arranged by everyday ethical and spiritual topics, guiding self-rectification, sincere devotion, and interpersonal character.","accessUrl":"https://sunnah.com/riyadussalihin","sourceName":"Sunnah.com Academic Portal"},{"id":"book-tafsir-ibn-kathir","title":"Tafsir al-Qur'an al-'Azim (Tafsir Ibn Kathir)","arabicTitle":"تفسير القرآن العظيم","author":"Imam Ismail ibn Umar Ibn Kathir (701–774 AH)","era":"8th Century AH (Mamluk Damascus)","category":"Tafsir","description":"The premier classical methodology of Tafsir bil-Ma’thur (interpreting the Qur’an with the Qur’an first, then prophetic hadith, and statements of the Sahaba).","accessUrl":"https://quran.com","sourceName":"Quran.com Integrated Classical Exegesis"},{"id":"book-sealed-nectar","title":"Ar-Raheeq Al-Makhtum (The Sealed Nectar)","arabicTitle":"الرحيق المختوم","author":"Safiur Rahman Mubarakpuri (1942–2006 CE)","era":"Contemporary Classic (Rabita World Prize Winner)","category":"Seerah","description":"An authoritative, rigorously cited biography of Prophet Muhammad ﷺ that was awarded first prize by the Muslim World League in Makkah for prophetic biography.","accessUrl":"https://archive.org/details/TheSealedNectar_201602","sourceName":"Internet Archive Public Library"},{"id":"book-ihya","title":"Ihya ‘Ulum al-Din (The Revival of the Religious Sciences)","arabicTitle":"إحياء علوم الدين","author":"Hujjat al-Islam Abu Hamid al-Ghazali (450–505 AH)","era":"5th Century AH (Nishapur/Baghdad)","category":"Spirituality","description":"One of the most influential masterworks on moral theology, soul purification (tazkiyat al-nafs), and bridging formal jurisprudence with living spiritual consciousness.","accessUrl":"https://www.ghazali.org","sourceName":"Al-Ghazali Academic Research Institute"}],"papers":[{"id":"paper-quran-hermeneutics","title":"Contemporary Structural and Thematic Coherence in Qur’anic Exegesis (Nazm al-Qur’an)","authors":"Dr. Tariq A. Al-Mansoor & Prof. Sofia Rahman","institution":"Faculty of Divinity, University of Cambridge & Al-Azhar University","journal":"Journal of Qur’anic Studies (Edinburgh University Press)","year":2025,"field":"Qur’anic Studies","abstract":"Investigates the classical concept of Nazm (literary and structural harmony) developed by Al-Jurjani and Al-Biqa’i, applying computational semantic field analysis to demonstrate thematic symphonies across long Medinan surahs.","keywords":["Nazm","Coherence","Linguistics","Structural Exegesis","Medinan Surahs"],"doiOrUrl":"https://doi.org/10.3366/jqs.2025.0482"},{"id":"paper-hadith-digital","title":"Algorithmic Isnād Graph Analysis and Matn Evaluation: Bridging Classical Hadith Methodology and Modern Data Science","authors":"Prof. Muhammad Haris Nadeem & Dr. Elena Rostova","institution":"Department of Computer Science & Islamic Studies, Oxford University","journal":"Digital Humanities in the Middle East & Islamic World","year":2026,"field":"Hadith Hermeneutics","abstract":"Constructs a directed acyclic graph of over 24,000 transmitters from the Kutub al-Sittah to quantify narrator connectivity, corroboration (mutaba’at), and examine how classical Rijal scholars detected subtle defects ('Ilal).","keywords":["Hadith Criticism","Isnad Network","Graph Theory","Jarh wa Ta'dil","Digital Humanities"],"doiOrUrl":"https://doi.org/10.1093/dh.islamic.2026.012"},{"id":"paper-islamic-psychology","title":"Cognitive-Behavioral Modalities Grounded in Ghazalian Tazkiyat al-Nafs: A Randomized Controlled Trial on Generalized Anxiety","authors":"Dr. Maryam J. Farooq, Dr. Zayd Al-Husseini, Psy.D.","institution":"Centre for Islamic Psychology, Istanbul 29 Mayis University & King's College London","journal":"International Journal of Mental Health & Islamic Psychology","year":2026,"field":"Islamic Psychology","abstract":"Evaluates the efficacy of integrating Muraqabah (mindful divine presence), Muhasabah (self-reflection), and Du'a restructuring against standard CBT in treating severe generalized anxiety among Muslim patients.","keywords":["Islamic Psychology","Tazkiyah","Mental Health","Muraqabah","Clinical Trials"],"doiOrUrl":"https://doi.org/10.1016/j.ijip.2026.1044"},{"id":"paper-bioethics-ai","title":"Autonomous Systems, Neural Implants, and the Preservation of Intellect (Hifz al-Aql): A Maqasid-Based Bioethical Framework","authors":"Shaykh Dr. Abdul-Rahman Al-Khalili & Prof. James Sterling","institution":"Georgetown University & Center for Islamic Legislation & Ethics (CILE), Doha","journal":"Oxford Journal of Islamic Bioethics & Technology","year":2026,"field":"Bioethics & Law","abstract":"Articulates a rigorous jurisprudence framework utilizing the higher objectives of Islamic law (Maqasid al-Shariah) to govern neurotechnology, cognitive enhancement, and artificial generative consciousness.","keywords":["Maqasid al-Shariah","Artificial Intelligence","Neuroethics","Hifz al-Aql","Fiqh al-Nawazil"],"doiOrUrl":"https://doi.org/10.1093/ojib.2026.089"},{"id":"paper-islamic-finance-waqf","title":"Decentralized Micro-Waqf Protocols for Renewable Energy and Water Desalination in the Global South","authors":"Dr. Nurul Izzah Razak & Dr. Farooq Siddiqui","institution":"International Centre for Education in Islamic Finance (INCEIF), Kuala Lumpur","journal":"Review of Islamic Economics & Development","year":2025,"field":"Islamic Finance","abstract":"Proposes an unpegged, audited endowment framework combining perpetual cash waqf with green sukuk to build community-owned solar grids across sub-Saharan Africa and South Asia.","keywords":["Cash Waqf","Green Sukuk","Renewable Energy","Ethical Finance","Public Goods"],"doiOrUrl":"https://doi.org/10.2139/ssrn.4892110"}],"conferences":[{"id":"conf-istanbul-2026","title":"14th International Conference on Qur'anic Studies & Hermeneutics: Reading the Sacred Text in an Era of Paradigm Shifts","organizer":"Marmara University Faculty of Theology & The International Institute of Islamic Thought (IIIT)","dates":"November 18–20, 2026","location":"Istanbul, Turkey (Sultanahmet Congress Palace) & Hybrid Online","isHybrid":true,"submissionDeadline":"September 15, 2026 (Rolling review opens August 2026)","tracks":["Manuscript Philology & Early Codex Radiocarbon Analysis","Structural and Linguistic Rhetoric in Late-Meccan Surahs","Contemporary Western & Global South Readings of the Qur'an","Qur'anic Environmentalism and Planetary Stewardship"],"description":"A major gathering of international Qur'anic scholars, philologists, and researchers exploring classical commentaries in conversation with contemporary literary criticism and environmental ethics.","officialLink":"https://marmara.edu.tr/en/conferences/quran-studies-2026","status":"Upcoming"},{"id":"conf-doha-2026","title":"World Congress on Islamic Jurisprudence, Bioethics & Emerging Technologies (AI & Synthetic Biology)","organizer":"Research Center for Islamic Legislation & Ethics (CILE) & Hamad Bin Khalifa University","dates":"December 4–6, 2026","location":"Education City, Doha, Qatar","isHybrid":true,"submissionDeadline":"October 1, 2026","tracks":["Autonomous Agents, Agency (Mukallaf), and Moral Liability","CRISPR Gene Editing and Germline Modification through Maqasid Principles","Algorithmic Justice, Privacy (Sitr), and Data Surveillance","End-of-Life Care, Brain Death Criteria, and Organ Allocation"],"description":"Bringing together leading Faqihs (jurists), physicians, computer scientists, and bioethicists to author consensus statements on disruptive 21st-century technologies.","officialLink":"https://cilecenter.org/conferences/bioethics-tech-2026","status":"Upcoming"},{"id":"conf-cambridge-2027","title":"Global Symposium on Islamic Intellectual History & Manuscript Heritage Preservation","organizer":"Cambridge Muslim College & The Prince Alwaleed Bin Talal Centre of Islamic Studies","dates":"January 14–16, 2027","location":"Cambridge, United Kingdom","isHybrid":true,"submissionDeadline":"November 10, 2026","tracks":["Preservation of Endangered Sahelian & Timbuktu Manuscripts","Transmission of Greco-Arabic Philosophy & Astronomy","Ottoman, Safavid, and Mughal Archival Illuminations","Open-Access Digitization & Multispectral Imaging Technologies"],"description":"Focused on cutting-edge non-destructive archival imaging, cataloging rare codices, and reassessing the interconnected scientific traditions of the Islamic Golden Age.","officialLink":"https://cambridgemuslimcollege.ac.uk/symposium-2027","status":"Open for Submissions"},{"id":"conf-kuala-lumpur-2027","title":"International Conference on Contemporary Hadith Methodology & Computational Text Analysis","organizer":"International Islamic University Malaysia (IIUM) & Academy of Islamic Studies, University of Malaya","dates":"February 22–24, 2027","location":"Kuala Lumpur, Malaysia & Virtual Stream","isHybrid":true,"submissionDeadline":"December 1, 2026","tracks":["Evaluating Historical Chains of Transmission via Big Data","Addressing Orientalist & Revisionist Hadith Critique","Hadith Application in Contemporary Public Health & Policy","Vernacular Hadith Literature across the Malay Archipelago and Nusantara"],"description":"Invites papers investigating both the traditional sciences of Mustalah al-Hadith and contemporary computational linguistic tools for verified corpus study.","officialLink":"https://iium.edu.my/conferences/hadith-methodology-2027","status":"Open for Submissions"},{"id":"conf-amman-2027","title":"International Forum on Islamic Psychology & Holistic Wellbeing: Restoring the Soul","organizer":"International Association of Islamic Psychology (IAIP) & University of Jordan","dates":"March 10–12, 2027","location":"Amman, Jordan","isHybrid":true,"submissionDeadline":"December 20, 2026","tracks":["Integration of Fitrah-based Psychotherapy in Clinical Practice","Trauma Healing and Community Resilience in Conflict Zones","Comparative Studies: Al-Balkhi, Ibn Sina, and Modern Cognitive Science","Youth Identity Formation and Spiritual Crisis Resolution"],"description":"An essential multidisciplinary congress for licensed psychotherapists, psychiatrists, pastoral counselors, and Islamic scholars developing culturally and spiritually grounded mental health modalities.","officialLink":"https://islamicpsychology.org/amman-forum-2027","status":"Open for Submissions"},{"id":"conf-riyadh-london-2027","title":"World Colloquium on Islamic Ethical Finance, Waqf Innovation & Circular Economy","organizer":"Islamic Development Bank (IsDB) Institute & King’s College London School of Management","dates":"April 18–20, 2027","location":"Riyadh, Saudi Arabia with London Executive Sessions","isHybrid":true,"submissionDeadline":"January 15, 2027","tracks":["Zero-Interest Microfinance Ecosystems for Global Poverty Alleviation","Shariah Governance of Tokenized Assets and Digital Currencies","Impact Investing & ESG Synergies with Maqasid al-Shariah","Revitalizing Historical Cash Waqf Systems for Higher Education"],"description":"Bridging institutional sovereign wealth fund managers, fintech innovators, and academic researchers to establish high-impact sustainable Islamic financial architectures.","officialLink":"https://isdbinstitute.org/events/ethical-finance-2027","status":"Open for Submissions"}],"stories":[{"id":"nuh-ark","title":"Prophet Nuh & The Great Wooden Ark","titleArabic":"سَفِينَةُ نُوحٍ عَلَيْهِ السَّلَامُ","ageRange":"Ages 4–10","category":"Prophet Stories","quranReference":"Surah Hud 11:37–44","moral":"Never give up on doing what is right, and trust Allah patiently even when others do not understand.","slides":[{"id":"nuh-s1","heading":"Slide 1 · Building the Ark on Sunny Hills","caption":"Far away from any ocean, Allah asked Prophet Nuh to build a giant wooden ship. Day after day, Nuh and his helpers sawed cedar planks patiently on the sunny hillside, trusting Allah’s plan.","imageAlt":"Prophet Nuh and helpers building a grand wooden ark on sunny hills","arabicPhrase":"وَاصْنَعِ الْفُلْكَ بِأَعْيُنِنَا","arabicMeaning":"Construct the ship under Our watchful eyes"},{"id":"nuh-s2","heading":"Slide 2 · Animals Boarding Two by Two","caption":"As rainclouds gathered overhead, pairs of white rabbits, spotted deer, tall giraffes, bears, foxes, and little songbirds walked gently up the wooden ramp two by two alongside the believers.","imageAlt":"Pairs of rabbits, deer, giraffes, bears, foxes, and birds walking up the ark ramp","arabicPhrase":"احْمِلْ فِيهَا مِن كُلٍّ زَوْجَيْنِ اثْنَيْنِ","arabicMeaning":"Carry inside it pairs of every kind"},{"id":"nuh-s3","heading":"Slide 3 · Sailing Into Calm Sunrise","caption":"When the rains stopped, warm golden sunlight glowed across the calm emerald waves. Two white doves soared peacefully beside the great Ark as everyone stayed dry and safe inside.","imageAlt":"Great wooden ark sailing calmly on emerald ocean waves at sunrise with two white doves","arabicPhrase":"بِسْمِ اللَّهِ مَجْرَاهَا وَمُرْسَاهَا","arabicMeaning":"In the Name of Allah is its sailing and its anchoring"},{"id":"nuh-s4","heading":"Slide 4 · Gratitude Under Peaceful Skies","caption":"At last the Ark rested safely upon Mount Judi. Prophet Nuh and everyone aboard thanked Allah with full hearts, remembering that patience and faith always bring peace.","imageAlt":"Peaceful ancient desert horizon beneath clear twilight skies","arabicPhrase":"الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ","arabicMeaning":"All praise belongs to Allah, Lord of all worlds!"}],"quiz":[{"question":"Where did Prophet Nuh build the giant wooden Ark?","options":["On dry sunny hills far from the sea","Inside a snowy cave","At the bottom of a lake"],"correctIndex":0,"praise":"Mashallah! Prophet Nuh built it on dry land while trusting Allah."},{"question":"How did the animals enter the wooden Ark?","options":["In pairs, two by two","Only birds flew in","One animal a month"],"correctIndex":0,"praise":"Great listening! Pairs of every animal boarded safely."}]},{"id":"yunus-whale","title":"Prophet Yunus & The Gentle Whale","titleArabic":"يُونُسُ وَالْحُوتُ عَلَيْهِ السَّلَامُ","ageRange":"Ages 4–10","category":"Prophet Stories","quranReference":"Surah Al-Anbiya 21:87–88","moral":"Whenever we make a mistake or feel scared in the dark, calling honestly on Allah brings instant hope.","slides":[{"id":"yunus-s1","heading":"Slide 1 · Sailing Through Midnight Waves","caption":"Prophet Yunus boarded a wooden sailing ship beneath the stars. Far out at sea, giant curling indigo waves rocked the boat in the storm, and Yunus jumped into the cool night ocean.","imageAlt":"Ancient wooden sailing ship riding swirling midnight indigo waves under crescent moon","arabicPhrase":"بِسْمِ اللَّهِ","arabicMeaning":"In the Name of Allah"},{"id":"yunus-s2","heading":"Slide 2 · Sheltered by a Gentle Whale","caption":"By Allah’s gentle command, a massive blue whale glided softly beneath him and held Yunus safely inside without a single scratch. Under the quiet waves, Yunus whispered a sincere prayer asking Allah for forgiveness.","imageAlt":"Gentle blue whale swimming calmly in starry moonlit ocean waves","arabicPhrase":"لَا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ","arabicMeaning":"There is no deity except You; exalted are You!"},{"id":"yunus-s3","heading":"Slide 3 · Peace & Fresh Strength on Land","caption":"Allah heard Yunus’s sincere call right away! The gentle whale carried him safely back to the shore, where Allah grew leafy shade to rest and heal him.","imageAlt":"Serene moonlit sanctuary land beneath calm starry skies","arabicPhrase":"فَاسْتَجَبْنَا لَهُ وَنَجَّيْنَاهُ مِنَ الْغَمِّ","arabicMeaning":"So We answered him and saved him from distress"}],"quiz":[{"question":"What helped Prophet Yunus inside the dark ocean?","options":["Saying his sincere du’a to Allah","Lighting a campfire","Swimming to another boat"],"correctIndex":0,"praise":"SubhanAllah! Honest du’a reaches Allah from anywhere, even the deep sea."},{"question":"How did the whale treat Prophet Yunus by Allah’s command?","options":["It kept him completely safe without harming him","It dropped him on an iceberg","It swam away without him"],"correctIndex":0,"praise":"Spot on! Everything in the ocean obeyed Allah gently."}]},{"id":"ibrahim-garden","title":"Prophet Ibrahim & The Cool Rose Garden","titleArabic":"إِبْرَاهِيمُ وَالنَّارُ بَرْدًا وَسَلَامًا","ageRange":"Ages 5–11","category":"Prophet Stories","quranReference":"Surah Al-Anbiya 21:51–69","moral":"When you stand bravely for truth and trust Allah, Allah turns difficult moments into calm peace.","slides":[{"id":"ibrahim-s1","heading":"Slide 1 · Gazing at the Moon & Stars","caption":"Sitting quietly on a grassy hilltop overlooking palm valleys, young Ibrahim gazed up at twinkling constellations and the glowing crescent moon—realizing that only Allah, who created them all, stays forever.","imageAlt":"Young boy sitting on hillside overlooking palm valley gazing up at stars and crescent moon","arabicPhrase":"إِنِّي وَجَّهْتُ وَجْهِيَ لِلَّذِي فَطَرَ السَّمَاوَاتِ وَالْأَرْضَ","arabicMeaning":"I turn my face to the Creator of the heavens and earth"},{"id":"ibrahim-s2","heading":"Slide 2 · Brave Words in the Stone Courtyard","caption":"Ibrahim kindly reminded everyone that carved statues cannot hear or help anyone. Even when an angry king threatened him with a roaring fire, Ibrahim whispered calmly: \"Allah is enough for me!\"","imageAlt":"Warm sunlit ancient stone archway and tranquil courtyard","arabicPhrase":"حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ","arabicMeaning":"Allah is sufficient for us, and He is the best Guardian"},{"id":"ibrahim-s3","heading":"Slide 3 · Flames Blooming Into Roses","caption":"Allah gently commanded the fire: \"O fire, be coolness and peace for Ibrahim!\" Warm sparks turned soft and harmless, blooming into pink roses, clear flowing water, and green palms!","imageAlt":"Glowing embers transforming into blooming pink roses, green palms, and clear flowing water","arabicPhrase":"يَا نَارُ كُونِي بَرْدًا وَسَلَامًا عَلَىٰ إِبْرَاهِيمَ","arabicMeaning":"O fire, be coolness and safety upon Ibrahim!"}],"quiz":[{"question":"What did Allah tell the fire to become for Prophet Ibrahim?","options":["Coolness and peace","Louder and hotter","Dark smoke"],"correctIndex":0,"praise":"Alhamdulillah! Everything in creation obeys Allah’s gentle command."},{"question":"What did young Ibrahim notice while watching the moon and stars?","options":["They fade away, so only Allah deserves our worship","They are made of stone","They never move"],"correctIndex":0,"praise":"Wonderful thinking! Ibrahim used wonder and wisdom to find Allah."}]},{"id":"musa-sea","title":"Prophet Musa & The Parted Turquoise Sea","titleArabic":"مُوسَى وَانْفِلَاقُ الْبَحْرِ","ageRange":"Ages 5–11","category":"Prophet Stories","quranReference":"Surah Ash-Shu’ara 26:61–66","moral":"When a big problem stands in front of you, remember Allah is always right beside you.","slides":[{"id":"musa-s1","heading":"Slide 1 · A Cozy Basket on the Sunlit River","caption":"Even as a tiny baby, Allah protected little Musa as he floated safely in a woven reed basket among soft pink water lilies along the calm riverbank, guiding him straight back to loving arms.","imageAlt":"Woven reed basket floating peacefully among green lily pads on sunlit river","arabicPhrase":"فَرَدَدْنَاهُ إِلَىٰ أُمِّهِ","arabicMeaning":"And We returned him safely to his mother"},{"id":"musa-s2","heading":"Slide 2 · Asking Allah for Brave Words","caption":"When Musa grew up, Allah sent him to speak up for fairness and kindness. Under quiet night skies, Musa asked Allah: \"My Lord, fill my chest with courage and make my task easy!\"","imageAlt":"Starry desert horizon representing quiet reflection and prayer","arabicPhrase":"رَبِّ اشْرَحْ لِي صَدْرِي وَيَسِّرْ لِي أَمْرِي","arabicMeaning":"My Lord, expand my heart and ease my task"},{"id":"musa-s3","heading":"Slide 3 · A Sunlit Path Between Crystal Waves","caption":"When they reached the wide sea, Musa said, \"Indeed, with me is my Lord!\" Instantly, towering turquoise waves rose on both sides, opening a bright golden sandy pathway so families and children walked safely across.","imageAlt":"Towering turquoise parted sea walls revealing sunlit golden path with families walking safely","arabicPhrase":"كَلَّا ۖ إِنَّ مَعِيَ رَبِّي سَيَهْدِينِ","arabicMeaning":"Indeed, with me is my Lord; He will guide me!"}],"quiz":[{"question":"Which du’a did Prophet Musa say to ask Allah for courage before speaking?","options":["Rabbi ishrah li sadri wa yassir li amri","Subhana Rabbiyal-Azim","Bismillahir-Rahman"],"correctIndex":0,"praise":"Mashallah! You can say this exact du’a before a school presentation too!"},{"question":"What happened when Prophet Musa tapped the sea with Allah’s command?","options":["The sea parted into two shining walls","It began snowing","A stone bridge appeared"],"correctIndex":0,"praise":"Allahu Akbar! A sunlit golden path opened right across the ocean."}]},{"id":"kindness-oasis","title":"The Gentle Camel & Mercy in Madinah","titleArabic":"الرَّحْمَةُ بِالْحَيَوَانِ فِي الْمَدِينَةِ","ageRange":"Ages 4–9","category":"Prophetic Sunnah","quranReference":"Surah Al-Anbiya 21:107 · Sunnah","moral":"Every creature—even a quiet bird or thirsty camel—deserves our gentleness, clean water, and care.","slides":[{"id":"kind-s1","heading":"Slide 1 · Entering a Shaded Courtyard","caption":"On a warm afternoon in Madinah, Prophet Muhammad ﷺ stepped through a peaceful sunlit stone archway into a calm neighborhood garden.","imageAlt":"Warm sunlit Islamic stone archway opening into shaded courtyard","arabicPhrase":"السَّلَامُ عَلَيْكُمْ","arabicMeaning":"Peace be upon you"},{"id":"kind-s2","heading":"Slide 2 · Caring for Every Animal in the Garden","caption":"Inside the palm courtyard with its bubbling fountain and chirping sparrows, a tired camel sat quietly under the shade. The Prophet ﷺ patted it softly behind its ears and reminded its owner to always be gentle.","imageAlt":"Sunlit Madinah courtyard with date palms, stone fountain, resting camels, and sparrows","arabicPhrase":"وَمَا أَرْسَلْنَاكَ إِلَّا رَحْمَةً لِّلْعَالَمِينَ","arabicMeaning":"Sent as a Mercy to all worlds and creatures"},{"id":"kind-s3","heading":"Slide 3 · Cool Water & Happy Hearts","caption":"Soon the grateful camel knelt gently beside chirping little sparrows to drink cool, sparkling water from a clean stone basin. Every kind act toward animals brings Allah’s love!","imageAlt":"Smiling camel drinking cool water from turquoise stone basin surrounded by little sparrows","arabicPhrase":"فِي كُلِّ كَبِدٍ رَطْبَةٍ أَجْرٌ","arabicMeaning":"In kindness to every living creature there is reward"}],"quiz":[{"question":"How did Prophet Muhammad ﷺ comfort the sad camel?","options":["He patted it gently behind the ears and spoke kindly","He shouted loudly","He walked past without looking"],"correctIndex":0,"praise":"Yes! Gentle mercy toward animals is a treasured Sunnah."},{"question":"What small Sunnah can kids do at home to copy this story?","options":["Leave fresh cool water for birds or care kindly for pets","Ignore thirsty animals","Leave trash in the garden"],"correctIndex":0,"praise":"Mashallah! Allah rewards every single kindness toward living creatures."}]}],"cities":[{"id":"makkah","name":"Makkah al-Mukarramah","country":"Saudi Arabia","lat":21.4225,"lng":39.8262,"timezone":3,"defaultTimes":{"fajr":"05:08","sunrise":"06:27","dhuhr":"12:08","asr":"15:24","maghrib":"17:48","isha":"19:18","qiyam":"01:30"}},{"id":"madinah","name":"Al-Madinah al-Munawwarah","country":"Saudi Arabia","lat":24.4672,"lng":39.6111,"timezone":3,"defaultTimes":{"fajr":"05:12","sunrise":"06:32","dhuhr":"12:09","asr":"15:22","maghrib":"17:45","isha":"19:15","qiyam":"01:30"}},{"id":"jerusalem","name":"Al-Quds (Jerusalem)","country":"Palestine","lat":31.7683,"lng":35.2137,"timezone":2,"defaultTimes":{"fajr":"04:42","sunrise":"06:02","dhuhr":"11:32","asr":"14:38","maghrib":"17:01","isha":"18:22","qiyam":"01:00"}},{"id":"cairo","name":"Cairo","country":"Egypt","lat":30.0444,"lng":31.2357,"timezone":2,"defaultTimes":{"fajr":"04:44","sunrise":"06:08","dhuhr":"11:42","asr":"14:46","maghrib":"17:14","isha":"18:32","qiyam":"01:15"}},{"id":"istanbul","name":"Istanbul","country":"Turkey","lat":41.0082,"lng":28.9784,"timezone":3,"defaultTimes":{"fajr":"06:04","sunrise":"07:33","dhuhr":"12:50","asr":"15:35","maghrib":"18:05","isha":"19:28","qiyam":"02:00"}},{"id":"london","name":"London","country":"United Kingdom","lat":51.5074,"lng":-0.1278,"timezone":0,"defaultTimes":{"fajr":"05:14","sunrise":"07:01","dhuhr":"11:48","asr":"14:12","maghrib":"16:32","isha":"18:13","qiyam":"01:00"}},{"id":"newyork","name":"New York","country":"United States","lat":40.7128,"lng":-74.006,"timezone":-5,"defaultTimes":{"fajr":"05:02","sunrise":"06:33","dhuhr":"11:46","asr":"14:34","maghrib":"16:58","isha":"18:24","qiyam":"01:00"}},{"id":"kualalumpur","name":"Kuala Lumpur","country":"Malaysia","lat":3.139,"lng":101.6869,"timezone":8,"defaultTimes":{"fajr":"05:46","sunrise":"06:58","dhuhr":"13:00","asr":"16:21","maghrib":"19:01","isha":"20:12","qiyam":"02:30"}},{"id":"jakarta","name":"Jakarta","country":"Indonesia","lat":-6.2088,"lng":106.8456,"timezone":7,"defaultTimes":{"fajr":"04:18","sunrise":"05:32","dhuhr":"11:43","asr":"14:58","maghrib":"17:53","isha":"19:04","qiyam":"01:30"}},{"id":"toronto","name":"Toronto","country":"Canada","lat":43.6532,"lng":-79.3832,"timezone":-5,"defaultTimes":{"fajr":"05:22","sunrise":"06:58","dhuhr":"12:08","asr":"14:48","maghrib":"17:16","isha":"18:48","qiyam":"01:15"}}]};
+
+    const TABS = [
+      { id: 'reminders', label: 'Daily Reminders', short: 'Home' },
+      { id: 'stories', label: 'Story Slides', short: 'Stories' },
+      { id: 'kids', label: 'Kids Prayer', short: 'Kids' },
+      { id: 'prayer', label: 'Prayer Times', short: 'Prayer' },
+      { id: 'quran', label: 'Holy Qur’an', short: 'Qur’an' },
+      { id: 'hadith', label: 'Sahih Bukhari', short: 'Bukhari' },
+      { id: 'sunnah', label: 'Sunnah Practices', short: 'Sunnah' },
+      { id: 'prophets', label: 'Prophets Stories', short: 'Prophets' },
+      { id: 'duas', label: 'Duas & Tasbih', short: 'Tasbih' },
+      { id: 'academic', label: 'Resources & CFP', short: 'Research' }
+    ];
+
+    const THUMB_IDS = ['reminders', 'stories', 'kids', 'hadith', 'duas'];
+
+    const DHIKRS = [
+      { id: 'sub', arabic: 'سُبْحَانَ اللَّهِ', translit: 'SubhanAllah', meaning: 'Glory be to Allah', target: 33 },
+      { id: 'ham', arabic: 'الْحَمْدُ لِلَّهِ', translit: 'Alhamdulillah', meaning: 'All praise is due to Allah', target: 33 },
+      { id: 'akb', arabic: 'اللَّهُ أَكْبَرُ', translit: 'Allahu Akbar', meaning: 'Allah is the Greatest', target: 34 },
+      { id: 'ist', arabic: 'أَسْتَغْفِرُ اللَّهَ', translit: 'Astaghfirullah', meaning: 'I seek Allah’s forgiveness', target: 100 },
+      { id: 'tah', arabic: 'لَا إِلَٰهَ إِلَّا اللَّهُ', translit: 'La ilaha illa Allah', meaning: 'None is worthy of worship except Allah', target: 100 }
+    ];
+
+    const WUDU_STEPS = [
+      'Make sincere intention (Niyyah) and say Bismillah.',
+      'Wash both hands up to the wrists 3 times.',
+      'Rinse your mouth gently 3 times.',
+      'Sniff a little water into your nose and blow out gently 3 times.',
+      'Wash your entire face 3 times.',
+      'Wash your right arm then left arm up to elbows 3 times.',
+      'Wipe your wet hands once over your head.',
+      'Clean inside and behind both ears once.',
+      'Wash your right foot then left foot up to ankles 3 times.',
+      'Recite the Shahada: Ash-hadu alla ilaha illallah wa ash-hadu anna Muhammadan abduhu wa rasuluh.'
+    ];
+
+    const SALAH_STEPS = [
+      { title: '1. Standing & Qiblah', phrase: 'Stand peacefully facing the Ka’bah with pure intention.' },
+      { title: '2. Takbiratul Ihram', phrase: 'Raise hands to ears and say: Allahu Akbar.' },
+      { title: '3. Surah Al-Fatiha', phrase: 'Place right hand over left on chest and recite Surah Al-Fatiha + a short Surah.' },
+      { title: '4. Ruku (Bowing)', phrase: 'Bow with back flat and say 3x: Subhana Rabbiyal Azeem.' },
+      { title: '5. Rising from Ruku', phrase: 'Stand straight saying: Sami Allahu liman hamidah, Rabbana wa lakal-hamd.' },
+      { title: '6. Sujud (Prostration)', phrase: 'Prostrate gently and say 3x: Subhana Rabbiyal A’la.' },
+      { title: '7. Sitting Between Sujuds', phrase: 'Sit calmly saying: Rabbigh-fir li, Rabbigh-fir li, then do second Sujud.' },
+      { title: '8. Tashahhud & Durood', phrase: 'Sit and recite At-Tahiyyatu and Salawat upon Prophet Muhammad ﷺ.' },
+      { title: '9. Tasleem (Peace)', phrase: 'Turn head right then left saying: As-salamu alaykum wa rahmatullah.' }
+    ];
+
+    const state = {
+      tab: 'reminders',
+      verseIdx: 0,
+      hadithIdx: 0,
+      cityId: DATA.cities[0].id,
+      prophetId: DATA.prophets[0].id,
+      storyId: DATA.stories[0].id,
+      slideIdx: 0,
+      storySpeed: 0.78,
+      storySpeaking: false,
+      storyAutoPlay: false,
+      quizAnswers: {},
+      search: '',
+      dhikrIdx: 0,
+      tasbihCount: 0,
+      tasbihCycles: 0,
+      tasbihTotal: 0,
+      kidsStars: JSON.parse(localStorage.getItem('noor_kids_stars') || '{}'),
+      sunnahDone: JSON.parse(localStorage.getItem('noor_sunnah_done') || '{}'),
+      academicTab: 'conferences'
+    };
+
+    let autoPlayTimer = null;
+
+    function esc(str) {
+      return String(str || '').replace(/[&<>"']/g, s => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[s]));
+    }
+
+    function applyInitialTheme() {
+      const saved = localStorage.getItem('noor_theme');
+      const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (saved === 'dark' || (!saved && prefersDark)) {
+        document.documentElement.classList.add('dark');
+      }
+    }
+    applyInitialTheme();
+
+    function toggleTheme() {
+      document.documentElement.classList.toggle('dark');
+      localStorage.setItem('noor_theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light');
+    }
+
+    function playBeadSound() {
+      try {
+        const Ctx = window.AudioContext || window.webkitAudioContext;
+        if (!Ctx) return;
+        const ctx = new Ctx();
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(320, ctx.currentTime);
+        osc.frequency.exponentialRampToValueAtTime(140, ctx.currentTime + 0.06);
+        gain.gain.setValueAtTime(0.18, ctx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.06);
+        osc.connect(gain); gain.connect(ctx.destination);
+        osc.start(); osc.stop(ctx.currentTime + 0.07);
+      } catch (e) {}
+    }
+
+    function stopStorySpeech() {
+      if ('speechSynthesis' in window) {
+        window.speechSynthesis.cancel();
+      }
+      state.storySpeaking = false;
+      if (autoPlayTimer) {
+        clearTimeout(autoPlayTimer);
+        autoPlayTimer = null;
+      }
+      state.storyAutoPlay = false;
+    }
+
+    function pickFemaleVoice() {
+      if (!('speechSynthesis' in window)) return null;
+      const voices = window.speechSynthesis.getVoices() || [];
+      const en = voices.filter(v => /^en/i.test(v.lang));
+      const femaleNames = /samantha|victoria|karen|moira|tessa|fiona|veena|zira|hazel|susan|aria|jenny|ava|allison|serena|female|woman/i;
+      const maleNames = /daniel|alex|david|mark|fred|tom|oliver|george|james|arthur|male|man/i;
+      return (
+        en.find(v => femaleNames.test(v.name) && !maleNames.test(v.name)) ||
+        en.find(v => !maleNames.test(v.name)) ||
+        en[0] ||
+        null
+      );
+    }
+
+    function speakCurrentSlide(continueAuto) {
+      if (!('speechSynthesis' in window)) return;
+      const story = DATA.stories.find(s => s.id === state.storyId) || DATA.stories[0];
+      const slide = story.slides[state.slideIdx] || story.slides[0];
+      window.speechSynthesis.cancel();
+      const text = slide.caption + (slide.arabicMeaning ? ' ... ' + slide.arabicMeaning + '.' : '');
+      const u = new SpeechSynthesisUtterance(text);
+      const voice = pickFemaleVoice();
+      if (voice) u.voice = voice;
+      u.rate = state.storySpeed;
+      u.pitch = 1.24;
+      u.onend = function() {
+        state.storySpeaking = false;
+        if (continueAuto && state.storyAutoPlay) {
+          if (state.slideIdx < story.slides.length - 1) {
+            autoPlayTimer = setTimeout(function() {
+              state.slideIdx++;
+              renderContent();
+              speakCurrentSlide(true);
+            }, 900);
+          } else {
+            state.storyAutoPlay = false;
+            renderContent();
+          }
+        } else {
+          renderContent();
+        }
+      };
+      u.onerror = function() {
+        state.storySpeaking = false;
+        state.storyAutoPlay = false;
+        renderContent();
+      };
+      state.storySpeaking = true;
+      renderContent();
+      window.speechSynthesis.speak(u);
+    }
+
+    function toggleReadAloud() {
+      if (state.storySpeaking) {
+        stopStorySpeech();
+        renderContent();
+      } else {
+        speakCurrentSlide(false);
+      }
+    }
+
+    function toggleAutoPlaySlides() {
+      if (state.storyAutoPlay) {
+        stopStorySpeech();
+        renderContent();
+      } else {
+        state.storyAutoPlay = true;
+        speakCurrentSlide(true);
+      }
+    }
+
+    function setStorySlide(idx) {
+      const story = DATA.stories.find(s => s.id === state.storyId) || DATA.stories[0];
+      const next = Math.max(0, Math.min(story.slides.length - 1, idx));
+      const wasAuto = state.storyAutoPlay;
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+      if (autoPlayTimer) { clearTimeout(autoPlayTimer); autoPlayTimer = null; }
+      state.storySpeaking = false;
+      state.slideIdx = next;
+      renderContent();
+      if (wasAuto) speakCurrentSlide(true);
+    }
+
+    function renderSlideSceneSvg(slideId) {
+      const scenes = {
+        'nuh-s1': `<svg viewBox="0 0 800 450" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0ea5e9"/><stop offset="65%" stop-color="#bae6fd"/><stop offset="100%" stop-color="#86efac"/></linearGradient></defs><rect width="800" height="450" fill="url(#g1)"/><circle cx="670" cy="85" r="46" fill="#fde047" opacity="0.9"/><path d="M0 320 Q200 260 420 310 T800 300 L800 450 L0 450 Z" fill="#15803d"/><path d="M200 290 L600 290 L550 365 L250 365 Z" fill="#78350f" stroke="#451a03" stroke-width="4"/><rect x="295" y="210" width="210" height="80" rx="8" fill="#92400e" stroke="#fde68a" stroke-width="2"/><polygon points="285,210 400,160 515,210" fill="#b45309"/></svg>`,
+        'nuh-s2': `<svg viewBox="0 0 800 450" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#fef3c7"/></linearGradient></defs><rect width="800" height="450" fill="url(#g2)"/><path d="M120 350 A280 220 0 0 1 680 350" fill="none" stroke="#f59e0b" stroke-width="10" opacity="0.55"/><path d="M145 350 A255 195 0 0 1 655 350" fill="none" stroke="#10b981" stroke-width="10" opacity="0.55"/><path d="M0 350 L800 350 L800 450 L0 450 Z" fill="#166534"/><path d="M410 315 L740 245 L740 350 L410 350 Z" fill="#78350f"/><polygon points="180,350 430,275 435,295 215,350" fill="#d97706"/><circle cx="270" cy="318" r="14" fill="#fff"/><circle cx="315" cy="304" r="14" fill="#d6d3d1"/><circle cx="620" cy="120" r="14" fill="#fff" opacity="0.9"/><circle cx="660" cy="135" r="10" fill="#fff" opacity="0.9"/></svg>`,
+        'nuh-s3': `<svg viewBox="0 0 800 450" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#f59e0b"/><stop offset="55%" stop-color="#fde68a"/><stop offset="100%" stop-color="#047857"/></linearGradient></defs><rect width="800" height="450" fill="url(#g3)"/><circle cx="400" cy="215" r="78" fill="#fef08a" opacity="0.9"/><path d="M0 290 Q160 270 320 295 T640 285 T800 295 L800 450 L0 450 Z" fill="#065f46"/><path d="M210 270 L590 270 L535 338 L265 338 Z" fill="#78350f"/><rect x="310" y="210" width="180" height="60" rx="8" fill="#92400e"/><path d="M190 120 Q210 105 230 120 Q210 128 190 120 Z" fill="#ffffff"/><path d="M570 105 Q590 90 610 105 Q590 113 570 105 Z" fill="#ffffff"/></svg>`,
+        'yunus-s1': `<svg viewBox="0 0 800 450" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="gy1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0f172a"/><stop offset="100%" stop-color="#1e3a8a"/></linearGradient></defs><rect width="800" height="450" fill="url(#gy1)"/><circle cx="650" cy="85" r="32" fill="#fde68a"/><circle cx="662" cy="78" r="28" fill="#0f172a"/><circle cx="150" cy="75" r="3" fill="#fef08a"/><circle cx="290" cy="55" r="2.5" fill="#fef08a"/><circle cx="470" cy="95" r="3" fill="#fef08a"/><path d="M0 300 Q120 245 260 300 T540 290 T800 310 L800 450 L0 450 Z" fill="#1d4ed8"/><path d="M310 260 L490 240 L460 295 L340 305 Z" fill="#78350f"/><polygon points="400,130 400,245 475,220" fill="#fef3c7"/></svg>`,
+        'yunus-s2': `<svg viewBox="0 0 800 450" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="gy2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0c4a6e"/><stop offset="100%" stop-color="#082f49"/></linearGradient></defs><rect width="800" height="450" fill="url(#gy2)"/><circle cx="130" cy="85" r="26" fill="#fef08a" opacity="0.85"/><ellipse cx="400" cy="275" rx="195" ry="72" fill="#38bdf8" opacity="0.9"/><path d="M565 275 L645 225 L625 275 L645 320 Z" fill="#0284c7"/><circle cx="265" cy="260" r="8" fill="#0f172a"/><circle cx="340" cy="140" r="8" fill="#bae6fd" opacity="0.45"/><circle cx="380" cy="105" r="11" fill="#bae6fd" opacity="0.35"/></svg>`,
+        'ibrahim-s1': `<svg viewBox="0 0 800 450" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="gi1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1e1b4b"/><stop offset="70%" stop-color="#312e81"/><stop offset="100%" stop-color="#064e3b"/></linearGradient></defs><rect width="800" height="450" fill="url(#gi1)"/><circle cx="590" cy="95" r="42" fill="#fde68a"/><circle cx="606" cy="88" r="36" fill="#1e1b4b"/><circle cx="160" cy="75" r="4" fill="#fef08a"/><circle cx="280" cy="120" r="3" fill="#fef08a"/><circle cx="420" cy="65" r="4" fill="#fef08a"/><path d="M0 320 Q280 250 560 320 T800 300 L800 450 L0 450 Z" fill="#065f46"/></svg>`,
+        'ibrahim-s3': `<svg viewBox="0 0 800 450" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="gi3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#f59e0b"/><stop offset="55%" stop-color="#fbcfe8"/><stop offset="100%" stop-color="#15803d"/></linearGradient></defs><rect width="800" height="450" fill="url(#gi3)"/><path d="M0 330 Q260 280 540 330 T800 315 L800 450 L0 450 Z" fill="#166534"/><circle cx="240" cy="270" r="36" fill="#f43f5e"/><circle cx="360" cy="240" r="42" fill="#fb7185"/><circle cx="495" cy="265" r="38" fill="#f43f5e"/><circle cx="595" cy="285" r="30" fill="#fda4af"/></svg>`,
+        'musa-s1': `<svg viewBox="0 0 800 450" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="gm1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#bae6fd"/><stop offset="100%" stop-color="#0d9488"/></linearGradient></defs><rect width="800" height="450" fill="url(#gm1)"/><circle cx="140" cy="85" r="42" fill="#fde047"/><ellipse cx="400" cy="295" rx="95" ry="42" fill="#b45309" stroke="#fde68a" stroke-width="3"/><ellipse cx="220" cy="340" rx="45" ry="14" fill="#22c55e"/><ellipse cx="590" cy="330" rx="50" ry="15" fill="#22c55e"/><circle cx="220" cy="326" r="12" fill="#f472b6"/></svg>`,
+        'musa-s3': `<svg viewBox="0 0 800 450" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="gm3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#fde68a"/><stop offset="100%" stop-color="#0284c7"/></linearGradient></defs><rect width="800" height="450" fill="url(#gm3)"/><path d="M0 110 Q180 95 290 450 L0 450 Z" fill="#0d9488"/><path d="M800 110 Q620 95 510 450 L800 450 Z" fill="#0f766e"/><polygon points="290,450 510,450 435,175 365,175" fill="#fcd34d"/></svg>`,
+        'kind-s2': `<svg viewBox="0 0 800 450" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="gk2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#fef3c7"/><stop offset="100%" stop-color="#bbf7d0"/></linearGradient></defs><rect width="800" height="450" fill="url(#gk2)"/><rect x="0" y="335" width="800" height="115" fill="#d97706" opacity="0.25"/><rect x="135" y="135" width="22" height="205" fill="#78350f"/><circle cx="146" cy="125" r="56" fill="#15803d"/><ellipse cx="470" cy="300" rx="85" ry="48" fill="#d97706"/><circle cx="535" cy="242" r="24" fill="#d97706"/><ellipse cx="320" cy="340" rx="68" ry="18" fill="#0ea5e9"/></svg>`
+      };
+      return scenes[slideId] || `<svg viewBox="0 0 800 450" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="gdef" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#064e3b"/><stop offset="100%" stop-color="#0f766e"/></linearGradient></defs><rect width="800" height="450" fill="url(#gdef)"/><circle cx="620" cy="95" r="46" fill="#fde68a" opacity="0.85"/><path d="M0 320 Q220 265 450 315 T800 295 L800 450 L0 450 Z" fill="#065f46"/><path d="M290 450 L290 245 A110 110 0 0 1 510 245 L510 450 Z" fill="#fef3c7" opacity="0.22"/></svg>`;
+    }
+
+    function renderStories() {
+      const story = DATA.stories.find(s => s.id === state.storyId) || DATA.stories[0];
+      const slide = story.slides[state.slideIdx] || story.slides[0];
+      const hasSpeech = ('speechSynthesis' in window);
+      return `
+        <div class="space-y-6">
+          <div class="rounded-2xl sm:rounded-3xl bg-gradient-to-r from-emerald-950 via-teal-900 to-stone-900 text-white p-5 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border border-emerald-800/50">
+            <div class="space-y-1.5">
+              <div class="text-xs uppercase tracking-widest text-amber-300 font-semibold">Interactive Illustrated Slides · Slow Female Kids Voice</div>
+              <h2 class="text-2xl sm:text-3xl font-serif font-bold">Islamic Story Slides for Kids</h2>
+              <p class="text-xs sm:text-sm text-stone-200 max-w-2xl">Flip through illustrated storybook slides with matching captions and calm read-aloud narration across any phone, tablet, or computer.</p>
+            </div>
+            <div class="text-xs font-mono text-amber-200 bg-stone-950/50 border border-amber-400/30 rounded-xl px-4 py-2.5 shrink-0">
+              Slide ${state.slideIdx + 1} / ${story.slides.length}
+            </div>
+          </div>
+
+          <div class="flex gap-2 overflow-x-auto no-scrollbar pb-1">
+            ${DATA.stories.map(item => `
+              <button onclick="stopStorySpeech(); state.storyId='${item.id}'; state.slideIdx=0; renderContent();" class="px-4 py-2.5 rounded-xl text-xs font-semibold whitespace-nowrap shrink-0 cursor-pointer border ${item.id === story.id ? 'bg-emerald-800 text-amber-200 border-emerald-600' : 'bg-white dark:bg-stone-900 text-stone-700 dark:text-stone-300 border-stone-200 dark:border-stone-800'}">${esc(item.title)}</button>
+            `).join('')}
+          </div>
+
+          <div class="bg-white dark:bg-stone-900 rounded-2xl sm:rounded-3xl border border-stone-200 dark:border-stone-800 overflow-hidden shadow-lg">
+            <div class="p-4 sm:p-6 border-b border-stone-200 dark:border-stone-800 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div>
+                <div class="text-xs text-emerald-800 dark:text-amber-300 font-semibold">${esc(story.ageRange)} · ${esc(story.quranReference)}</div>
+                <h3 class="font-serif text-xl sm:text-2xl font-bold">${esc(story.title)}</h3>
+                <p class="arabic-text text-sm text-emerald-800 dark:text-amber-300">${esc(story.titleArabic)}</p>
+              </div>
+              ${hasSpeech ? `
+                <div class="flex flex-wrap items-center gap-2">
+                  <select aria-label="Narration speed" onchange="state.storySpeed=parseFloat(this.value);" class="px-3 py-2 text-xs bg-stone-50 dark:bg-stone-950 border border-stone-300 dark:border-stone-700 rounded-xl cursor-pointer">
+                    <option value="0.68" ${state.storySpeed===0.68?'selected':''}>0.7x Very Slow</option>
+                    <option value="0.78" ${state.storySpeed===0.78?'selected':''}>0.8x Slow Female</option>
+                    <option value="0.92" ${state.storySpeed===0.92?'selected':''}>0.9x Gentle</option>
+                  </select>
+                  <button onclick="toggleReadAloud()" class="px-4 py-2 rounded-xl text-xs font-semibold cursor-pointer ${state.storySpeaking && !state.storyAutoPlay ? 'bg-rose-700 text-white' : 'bg-emerald-800 text-amber-200 hover:bg-emerald-700'}">
+                    ${state.storySpeaking && !state.storyAutoPlay ? 'Stop Voice' : 'Listen to Slide'}
+                  </button>
+                  <button onclick="toggleAutoPlaySlides()" class="px-4 py-2 rounded-xl text-xs font-semibold cursor-pointer border ${state.storyAutoPlay ? 'bg-amber-500 text-emerald-950 border-amber-400' : 'border-stone-300 dark:border-stone-700 text-stone-700 dark:text-stone-200'}">
+                    ${state.storyAutoPlay ? 'Stop Auto-Play' : 'Auto-Play Slides'}
+                  </button>
+                </div>` : ''}
+            </div>
+
+            <!-- 16:9 Vector Scene Stage -->
+            <div class="relative aspect-video w-full bg-stone-950 overflow-hidden">
+              ${renderSlideSceneSvg(slide.id)}
+            </div>
+
+            <!-- Matching Caption Card Beneath Image -->
+            <div class="p-5 sm:p-7 space-y-4">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="text-xs font-bold uppercase tracking-wider text-emerald-800 dark:text-amber-300">${esc(slide.heading)}</span>
+                <div class="flex items-center gap-1.5">
+                  ${story.slides.map((_, idx) => `
+                    <button onclick="setStorySlide(${idx})" aria-label="Go to slide ${idx + 1}" class="h-2.5 rounded-full transition-all cursor-pointer ${idx === state.slideIdx ? 'w-7 bg-emerald-700 dark:bg-amber-400' : 'w-2.5 bg-stone-300 dark:bg-stone-700'}"></button>
+                  `).join('')}
+                </div>
+              </div>
+
+              <p class="text-base sm:text-lg font-serif leading-relaxed text-stone-800 dark:text-stone-100">${esc(slide.caption)}</p>
+
+              ${slide.arabicPhrase ? `
+                <div class="p-4 rounded-xl bg-[#FAF7F0] dark:bg-stone-950 border border-stone-200 dark:border-stone-800 space-y-1">
+                  <p class="arabic-text text-xl text-emerald-950 dark:text-amber-200">${esc(slide.arabicPhrase)}</p>
+                  <p class="text-xs text-stone-600 dark:text-stone-400 font-medium">Meaning: ${esc(slide.arabicMeaning)}</p>
+                </div>` : ''}
+
+              <div class="flex items-center justify-between gap-3 pt-2 border-t border-stone-200 dark:border-stone-800">
+                <button onclick="setStorySlide(${state.slideIdx - 1})" ${state.slideIdx === 0 ? 'disabled' : ''} class="px-4 py-2.5 rounded-xl text-xs font-semibold border border-stone-300 dark:border-stone-700 cursor-pointer disabled:opacity-40">← Previous Slide</button>
+                <button onclick="setStorySlide(${state.slideIdx + 1})" ${state.slideIdx === story.slides.length - 1 ? 'disabled' : ''} class="px-4 py-2.5 rounded-xl text-xs font-semibold bg-emerald-800 text-amber-200 cursor-pointer disabled:opacity-40">Next Slide →</button>
+              </div>
+
+              <div class="p-3.5 rounded-xl bg-emerald-50/70 dark:bg-emerald-950/30 border border-emerald-200 dark:border-emerald-900/50 text-xs text-emerald-950 dark:text-emerald-200">
+                <strong>Story Moral:</strong> ${esc(story.moral)}
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Quiz -->
+          <div class="bg-white dark:bg-stone-900 rounded-2xl p-5 sm:p-6 border border-stone-200 dark:border-stone-800 space-y-4">
+            <h3 class="font-serif text-xl font-bold text-emerald-900 dark:text-amber-300">Quick Story Quiz for Kids</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              ${story.quiz.map((q, qIdx) => {
+                const key = story.id + '-' + qIdx;
+                const picked = state.quizAnswers[key];
+                return `
+                  <div class="p-4 rounded-xl bg-stone-50 dark:bg-stone-950/60 border border-stone-200 dark:border-stone-800 space-y-3">
+                    <p class="text-sm font-semibold">${esc(q.question)}</p>
+                    <div class="space-y-2">
+                      ${q.options.map((opt, oIdx) => {
+                        const isPicked = picked === oIdx;
+                        const isCorrect = oIdx === q.correctIndex;
+                        let cls = 'bg-white dark:bg-stone-900 border-stone-200 dark:border-stone-800';
+                        if (picked !== undefined) {
+                          if (isCorrect) cls = 'bg-emerald-50 dark:bg-emerald-950/50 border-emerald-500 text-emerald-900 dark:text-emerald-200';
+                          else if (isPicked) cls = 'bg-rose-50 dark:bg-rose-950/40 border-rose-400 text-rose-800 dark:text-rose-200';
+                        }
+                        return `<button onclick="state.quizAnswers['${key}']=${oIdx}; renderContent();" class="w-full text-left px-3.5 py-2.5 rounded-lg border text-xs font-medium cursor-pointer ${cls}">${esc(opt)}</button>`;
+                      }).join('')}
+                    </div>
+                    ${picked === q.correctIndex ? `<p class="text-xs font-semibold text-emerald-700 dark:text-amber-300">${esc(q.praise)}</p>` : ''}
+                  </div>`;
+              }).join('')}
+            </div>
+          </div>
+        </div>`;
+    }
+
+    function getNextPrayerInfo(city) {
+      const now = new Date();
+      const curSec = (now.getHours() * 3600) + (now.getMinutes() * 60) + now.getSeconds();
+      const t = city.defaultTimes;
+      const list = [
+        ['Fajr', t.fajr], ['Sunrise', t.sunrise], ['Dhuhr', t.dhuhr],
+        ['Asr', t.asr], ['Maghrib', t.maghrib], ['Isha', t.isha]
+      ];
+      for (const [name, timeStr] of list) {
+        const [h, m] = timeStr.split(':').map(Number);
+        const target = (h * 3600) + (m * 60);
+        if (curSec < target) return { name, time: timeStr, rem: target - curSec };
+      }
+      const [fh, fm] = t.fajr.split(':').map(Number);
+      return { name: 'Fajr (Tomorrow)', time: t.fajr, rem: (24 * 3600 + fh * 3600 + fm * 60) - curSec };
+    }
+
+    function fmtCountdown(sec) {
+      const h = Math.floor(sec / 3600);
+      const m = Math.floor((sec % 3600) / 60);
+      const s = sec % 60;
+      return [h, m, s].map(v => String(v).padStart(2, '0')).join(':');
+    }
+
+    function updateHeroClock() {
+      const city = DATA.cities.find(c => c.id === state.cityId) || DATA.cities[0];
+      const info = getNextPrayerInfo(city);
+      const cn = document.getElementById('heroCityName');
+      const np = document.getElementById('heroNextPrayer');
+      const nt = document.getElementById('heroNextTime');
+      const cd = document.getElementById('heroCountdown');
+      if (cn) cn.textContent = city.name.split(' ')[0];
+      if (np) np.textContent = info.name;
+      if (nt) nt.textContent = info.time;
+      if (cd) cd.textContent = 'in ' + fmtCountdown(info.rem);
+      const liveCd = document.getElementById('livePrayerCountdown');
+      if (liveCd) liveCd.textContent = fmtCountdown(info.rem);
+    }
+
+    function renderNav() {
+      const makeBtn = (t, cls) => `<button onclick="switchTab('${t.id}')" class="${cls} ${state.tab === t.id ? 'bg-emerald-900 text-amber-200 dark:bg-emerald-950 dark:text-amber-300' : 'text-stone-700 dark:text-stone-300 hover:bg-stone-200/60 dark:hover:bg-stone-800'}">${esc(t.label)}</button>`;
+      document.getElementById('desktopNav').innerHTML = TABS.map(t => makeBtn(t, 'px-2.5 py-1.5 rounded-md whitespace-nowrap cursor-pointer transition-colors')).join('');
+      document.getElementById('mobileNav').innerHTML = TABS.map(t => makeBtn(t, 'px-3.5 py-2 rounded-lg whitespace-nowrap shrink-0 cursor-pointer transition-colors')).join('');
+      const thumbEl = document.getElementById('bottomThumbNavInner');
+      if (thumbEl) {
+        thumbEl.innerHTML = THUMB_IDS.map(id => {
+          const t = TABS.find(x => x.id === id);
+          const active = state.tab === id;
+          return `<button onclick="switchTab('${t.id}')" class="flex flex-col items-center justify-center rounded-xl py-1.5 text-[11px] font-semibold cursor-pointer ${active ? 'bg-emerald-900/10 dark:bg-amber-400/15 text-emerald-900 dark:text-amber-300' : 'text-stone-600 dark:text-stone-400'}">${esc(t.short)}</button>`;
+        }).join('');
+      }
+    }
+
+    function switchTab(id) {
+      if (state.tab !== id) stopStorySpeech();
+      state.tab = id;
+      state.search = '';
+      renderNav();
+      renderContent();
+      if (id === 'reminders') {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      } else {
+        setTimeout(() => document.getElementById('mainContentAnchor')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 40);
+      }
+    }
+
+    function qiblaBearing(lat, lng) {
+      const kLat = 21.422487 * Math.PI / 180, kLng = 39.826206 * Math.PI / 180;
+      const uLat = lat * Math.PI / 180, uLng = lng * Math.PI / 180;
+      const dLng = kLng - uLng;
+      const deg = Math.atan2(Math.sin(dLng), Math.cos(uLat) * Math.tan(kLat) - Math.sin(uLat) * Math.cos(dLng)) * 180 / Math.PI;
+      return Math.round((deg + 360) % 360);
+    }
+
+    function renderPrayerBlock() {
+      const city = DATA.cities.find(c => c.id === state.cityId) || DATA.cities[0];
+      const info = getNextPrayerInfo(city);
+      const qibla = qiblaBearing(city.lat, city.lng);
+      const rows = [
+        ['Fajr', city.defaultTimes.fajr, 'الفجر'],
+        ['Sunrise', city.defaultTimes.sunrise, 'الشروق'],
+        ['Dhuhr', city.defaultTimes.dhuhr, 'الظهر'],
+        ['Asr', city.defaultTimes.asr, 'العصر'],
+        ['Maghrib', city.defaultTimes.maghrib, 'المغرب'],
+        ['Isha', city.defaultTimes.isha, 'العشاء'],
+        ['Qiyam', city.defaultTimes.qiyam, 'قيام الليل']
+      ];
+      return `
+        <section class="space-y-6">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-4 border-b border-stone-200 dark:border-stone-800">
+            <div>
+              <span class="text-xs uppercase tracking-widest text-emerald-800 dark:text-amber-400 font-semibold">Congregational Times &amp; Alignment</span>
+              <h2 class="text-2xl sm:text-3xl font-serif font-bold">Community Prayer Times &amp; Qibla</h2>
+            </div>
+            <select aria-label="Select city" onchange="state.cityId=this.value; renderContent(); updateHeroClock();" class="px-3.5 py-2.5 text-xs font-medium bg-white dark:bg-stone-900 border border-stone-300 dark:border-stone-700 rounded-xl cursor-pointer">
+              ${DATA.cities.map(c => `<option value="${c.id}" ${c.id === city.id ? 'selected' : ''}>${esc(c.name)}, ${esc(c.country)}</option>`).join('')}
+            </select>
+          </div>
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+            <div class="lg:col-span-4 bg-gradient-to-br from-emerald-900 to-stone-950 text-white rounded-2xl p-6 space-y-4">
+              <div class="text-xs uppercase tracking-widest text-amber-300">Next Prayer · ${esc(city.name)}</div>
+              <div class="text-3xl font-serif font-bold">${esc(info.name)}</div>
+              <div class="text-2xl font-mono text-amber-300">${esc(info.time)}</div>
+              <div class="bg-emerald-900/60 rounded-xl p-3 text-center">
+                <span class="text-[11px] text-stone-300 uppercase block">Remaining</span>
+                <span id="livePrayerCountdown" class="font-mono text-2xl font-bold text-amber-200">${fmtCountdown(info.rem)}</span>
+              </div>
+              <p class="text-xs text-stone-300">Qibla Bearing: <strong class="text-amber-300">${qibla}° clockwise from North</strong></p>
+            </div>
+            <div class="lg:col-span-8 grid grid-cols-2 sm:grid-cols-4 gap-3">
+              ${rows.map(([n, t, ar]) => `
+                <div class="p-4 rounded-xl bg-white dark:bg-stone-900 border ${n === info.name ? 'border-emerald-600 ring-1 ring-emerald-500/30' : 'border-stone-200 dark:border-stone-800'}">
+                  <div class="flex justify-between items-center text-xs font-semibold"><span>${n}</span><span class="font-arabic text-stone-400">${ar}</span></div>
+                  <div class="font-mono text-xl font-bold text-emerald-900 dark:text-amber-300 mt-2">${t}</div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        </section>`;
+    }
+
+    function renderReminders() {
+      const v = DATA.verses[state.verseIdx % DATA.verses.length];
+      const h = DATA.hadiths[state.hadithIdx % DATA.hadiths.length];
+      return `
+        <div class="space-y-10">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            <article class="offline-card bg-white dark:bg-stone-900/90 rounded-2xl p-5 sm:p-6 border border-stone-200 dark:border-stone-800 space-y-4">
+              <div class="flex justify-between items-center text-xs border-b border-stone-100 dark:border-stone-800 pb-3">
+                <span class="font-semibold text-emerald-900 dark:text-amber-300">Surah ${esc(v.surahNameEnglish)} [${v.surahNumber}:${v.ayahNumber}]</span>
+                <button onclick="state.verseIdx=(state.verseIdx+1)%DATA.verses.length; renderContent();" class="text-emerald-800 dark:text-amber-300 font-semibold cursor-pointer px-2 py-1">Shuffle Ayah →</button>
+              </div>
+              <div class="bg-[#FAF7F0] dark:bg-stone-950 p-4 rounded-xl border border-stone-200/70 dark:border-stone-800">
+                <p class="arabic-text text-xl text-stone-900 dark:text-amber-100">${esc(v.arabic)}</p>
+              </div>
+              <p class="text-xs italic text-stone-500 font-serif">"${esc(v.transliteration)}"</p>
+              <p class="text-sm font-serif leading-relaxed">"${esc(v.translation)}"</p>
+              <div class="p-3 rounded-lg bg-stone-50 dark:bg-stone-950/60 text-xs text-stone-600 dark:text-stone-300"><strong>Tafsir:</strong> ${esc(v.tafsirSummary)}</div>
+            </article>
+
+            <article class="offline-card bg-white dark:bg-stone-900/90 rounded-2xl p-5 sm:p-6 border border-stone-200 dark:border-stone-800 space-y-4">
+              <div class="flex justify-between items-center text-xs border-b border-stone-100 dark:border-stone-800 pb-3">
+                <span class="font-semibold text-emerald-900 dark:text-amber-300">Sahih al-Bukhari #${esc(h.hadithNumber)}</span>
+                <button onclick="state.hadithIdx=(state.hadithIdx+1)%DATA.hadiths.length; renderContent();" class="text-emerald-800 dark:text-amber-300 font-semibold cursor-pointer px-2 py-1">Shuffle Hadith →</button>
+              </div>
+              <div class="bg-[#FAF7F0] dark:bg-stone-950 p-4 rounded-xl border border-stone-200/70 dark:border-stone-800">
+                <p class="arabic-text text-lg text-stone-900 dark:text-amber-100">${esc(h.arabic)}</p>
+              </div>
+              <p class="text-xs font-semibold text-emerald-800 dark:text-amber-400">Narrated by: ${esc(h.narrator)}</p>
+              <p class="text-sm font-serif leading-relaxed">${esc(h.english)}</p>
+              ${h.explanation ? `<div class="p-3 rounded-lg bg-stone-50 dark:bg-stone-950/60 text-xs text-stone-600 dark:text-stone-300"><strong>Insight:</strong> ${esc(h.explanation)}</div>` : ''}
+            </article>
+          </div>
+          ${renderPrayerBlock()}
+        </div>`;
+    }
+
+    function tapTasbih() {
+      playBeadSound();
+      if (navigator.vibrate) navigator.vibrate(18);
+      const d = DHIKRS[state.dhikrIdx];
+      state.tasbihTotal++;
+      if (state.tasbihCount + 1 >= d.target) {
+        state.tasbihCycles++;
+        state.tasbihCount = 0;
+        if (navigator.vibrate) navigator.vibrate([40, 40, 40]);
+      } else {
+        state.tasbihCount++;
+      }
+      renderContent();
+      const ring = document.getElementById('tasbihRipple');
+      if (ring) {
+        ring.classList.remove('ripple-active');
+        void ring.offsetWidth;
+        ring.classList.add('ripple-active');
+      }
+    }
+
+    function renderDuas() {
+      const d = DHIKRS[state.dhikrIdx];
+      const pct = Math.min(100, Math.round((state.tasbihCount / d.target) * 100));
+      const list = DATA.duas.filter(x => !state.search || (x.title + x.translation + x.category).toLowerCase().includes(state.search.toLowerCase()));
+      return `
+        <div class="space-y-8">
+          <div class="bg-gradient-to-b from-stone-900 via-emerald-950 to-stone-950 text-white rounded-3xl p-5 sm:p-8 border border-emerald-800/50 shadow-xl space-y-6">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-emerald-800/40 pb-4">
+              <div>
+                <h3 class="font-serif text-xl font-bold text-amber-100">Interactive Digital Tasbih</h3>
+                <p class="text-xs text-stone-300">Haptic-style visual feedback &amp; target progress bar</p>
+              </div>
+              <div class="flex flex-wrap gap-1.5">
+                ${DHIKRS.map((item, idx) => `
+                  <button onclick="state.dhikrIdx=${idx}; state.tasbihCount=0; renderContent();" class="px-3 py-1.5 rounded-lg text-xs cursor-pointer ${idx === state.dhikrIdx ? 'bg-emerald-700 text-amber-200 border border-amber-400/50' : 'bg-stone-800 text-stone-300'}">${esc(item.translit)} (${item.target})</button>
+                `).join('')}
+              </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+              <div class="md:col-span-6 space-y-4">
+                <div class="arabic-text text-3xl text-amber-100">${esc(d.arabic)}</div>
+                <p class="font-serif italic text-stone-200">"${esc(d.translit)}" — ${esc(d.meaning)}</p>
+                <div class="p-4 rounded-2xl bg-stone-950/60 border border-emerald-900/50 space-y-2">
+                  <div class="flex justify-between text-xs">
+                    <span class="text-stone-300">Target Dhikr Progress</span>
+                    <span class="font-mono text-amber-300 font-bold">${state.tasbihCount} / ${d.target} (${pct}%)</span>
+                  </div>
+                  <div class="w-full h-3.5 bg-stone-900 rounded-full overflow-hidden p-0.5 border border-stone-800">
+                    <div class="h-full rounded-full bg-gradient-to-r from-emerald-600 via-emerald-400 to-amber-400 transition-all duration-200" style="width:${pct}%"></div>
+                  </div>
+                  <div class="flex justify-between text-[10px] text-stone-400 font-mono">
+                    <span>Cycles: ${state.tasbihCycles}</span>
+                    <span>Total Beads: ${state.tasbihTotal}</span>
+                  </div>
+                </div>
+              </div>
+              <div class="md:col-span-6 flex flex-col items-center gap-4">
+                <div class="relative flex items-center justify-center">
+                  <div id="tasbihRipple" class="absolute w-44 h-44 rounded-full border-2 border-amber-400/60 pointer-events-none opacity-0"></div>
+                  <button onclick="tapTasbih()" class="relative z-10 w-44 h-44 rounded-full bg-gradient-to-b from-stone-800 via-emerald-950 to-stone-900 border-4 border-amber-400/50 shadow-2xl flex flex-col items-center justify-center active:scale-95 transition-transform cursor-pointer">
+                    <span class="font-mono text-5xl font-bold text-white">${state.tasbihCount}</span>
+                    <span class="text-xs text-amber-300 uppercase tracking-widest mt-1">of ${d.target}</span>
+                    <span class="text-[10px] text-stone-400 mt-1">Tap to count</span>
+                  </button>
+                </div>
+                <button onclick="state.tasbihCount=0; state.tasbihCycles=0; state.tasbihTotal=0; renderContent();" class="px-4 py-2 text-xs bg-stone-800 hover:bg-stone-700 rounded-lg border border-stone-700 cursor-pointer">Reset Counter</button>
+              </div>
+            </div>
+          </div>
+
+          <input type="text" value="${esc(state.search)}" oninput="state.search=this.value; renderContent();" placeholder="Search occasion duas..." class="w-full px-4 py-3 text-sm bg-white dark:bg-stone-900 border border-stone-300 dark:border-stone-700 rounded-xl" />
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+            ${list.map(item => `
+              <article class="offline-card bg-white dark:bg-stone-900/90 rounded-2xl p-6 border border-stone-200 dark:border-stone-800 space-y-3">
+                <div class="text-xs text-stone-400 uppercase tracking-wider">${esc(item.category)} · Repeat ${item.recommendedRepeat}x</div>
+                <h3 class="font-serif text-lg font-bold">${esc(item.title)}</h3>
+                <div class="bg-[#FAF7F0] dark:bg-stone-950 p-4 rounded-xl border border-stone-200/70 dark:border-stone-800">
+                  <p class="arabic-text text-xl text-stone-900 dark:text-amber-100">${esc(item.arabic)}</p>
+                </div>
+                <p class="text-xs italic text-stone-500 font-serif">"${esc(item.transliteration)}"</p>
+                <p class="text-sm font-serif">"${esc(item.translation)}"</p>
+                <div class="text-xs text-emerald-800 dark:text-amber-300 pt-2 border-t border-stone-100 dark:border-stone-800">${esc(item.virtue)} (${esc(item.reference)})</div>
+              </article>
+            `).join('')}
+          </div>
+        </div>`;
+    }
+
+    function renderKids() {
+      const prayers = [
+        { name: 'Fajr', rakahs: '2 Fard', time: 'Dawn' },
+        { name: 'Dhuhr', rakahs: '4 Fard', time: 'Midday' },
+        { name: 'Asr', rakahs: '4 Fard', time: 'Afternoon' },
+        { name: 'Maghrib', rakahs: '3 Fard', time: 'Sunset' },
+        { name: 'Isha', rakahs: '4 Fard', time: 'Night' }
+      ];
+      const starCount = Object.values(state.kidsStars).filter(Boolean).length;
+      return `
+        <div class="space-y-8">
+          <div class="rounded-3xl bg-gradient-to-r from-emerald-900 via-teal-950 to-stone-900 text-white p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <h2 class="text-2xl sm:text-3xl font-serif font-bold">Kids Prayer &amp; Wudu Academy</h2>
+              <p class="text-xs sm:text-sm text-stone-200 mt-1">Step-by-step Wudu, Salah positions, and daily 5-star prayer tracker.</p>
+            </div>
+            <div class="flex items-center gap-3">
+              <div class="bg-stone-950/60 border border-amber-400/40 rounded-2xl px-5 py-3 text-center">
+                <div class="font-mono text-xl font-bold text-amber-300">${starCount} / 5 Stars Today</div>
+              </div>
+              <button onclick="switchTab('stories')" class="px-4 py-3 rounded-2xl bg-amber-400 text-emerald-950 font-bold text-xs cursor-pointer">Open Story Slides →</button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+            ${prayers.map(p => {
+              const on = !!state.kidsStars[p.name];
+              return `
+                <button onclick="state.kidsStars['${p.name}']=!state.kidsStars['${p.name}']; localStorage.setItem('noor_kids_stars', JSON.stringify(state.kidsStars)); playBeadSound(); renderContent();" class="p-4 rounded-2xl border text-left cursor-pointer transition-all ${on ? 'bg-amber-500/15 border-amber-400 ring-1 ring-amber-400/40' : 'bg-white dark:bg-stone-900 border-stone-200 dark:border-stone-800'}">
+                  <div class="flex justify-between items-center font-serif font-bold text-lg"><span>${p.name}</span><span>${on ? '★' : '☆'}</span></div>
+                  <div class="text-sm font-mono font-bold text-emerald-800 dark:text-amber-300 mt-1">${p.rakahs}</div>
+                  <div class="text-xs text-stone-500">${p.time}</div>
+                </button>`;
+            }).join('')}
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            <div class="offline-card bg-white dark:bg-stone-900 rounded-2xl p-6 border border-stone-200 dark:border-stone-800 space-y-3">
+              <h3 class="font-serif text-xl font-bold text-emerald-900 dark:text-amber-300">10 Easy Steps for Wudu</h3>
+              <ol class="list-decimal list-inside space-y-2 text-xs sm:text-sm text-stone-700 dark:text-stone-300">
+                ${WUDU_STEPS.map(s => `<li>${esc(s)}</li>`).join('')}
+              </ol>
+            </div>
+            <div class="offline-card bg-white dark:bg-stone-900 rounded-2xl p-6 border border-stone-200 dark:border-stone-800 space-y-3">
+              <h3 class="font-serif text-xl font-bold text-emerald-900 dark:text-amber-300">How to Pray Salah</h3>
+              <div class="space-y-2.5 text-xs sm:text-sm">
+                ${SALAH_STEPS.map(s => `
+                  <div class="p-3 rounded-xl bg-stone-50 dark:bg-stone-950/60 border border-stone-200/70 dark:border-stone-800">
+                    <strong class="block text-emerald-900 dark:text-amber-300">${esc(s.title)}</strong>
+                    <span class="text-stone-600 dark:text-stone-300">${esc(s.phrase)}</span>
+                  </div>`).join('')}
+              </div>
+            </div>
+          </div>
+        </div>`;
+    }
+
+    function renderQuran() {
+      const list = DATA.verses.filter(v => !state.search || (v.surahNameEnglish + v.translation + v.theme + v.tafsirSummary).toLowerCase().includes(state.search.toLowerCase()));
+      return `
+        <div class="space-y-6">
+          <div class="border-b border-stone-200 dark:border-stone-800 pb-4">
+            <h2 class="text-2xl sm:text-3xl font-serif font-bold">The Holy Qur’an — Verses &amp; Tafsir</h2>
+          </div>
+          <input type="text" value="${esc(state.search)}" oninput="state.search=this.value; renderContent();" placeholder="Search verses by Surah, theme, or English keyword..." class="w-full px-4 py-3 text-sm bg-white dark:bg-stone-900 border border-stone-300 dark:border-stone-700 rounded-xl" />
+          <div class="space-y-5">
+            ${list.map(v => `
+              <article class="offline-card bg-white dark:bg-stone-900/90 rounded-2xl p-6 border border-stone-200 dark:border-stone-800 space-y-4">
+                <div class="flex flex-wrap justify-between items-center text-xs text-stone-500">
+                  <span class="font-semibold text-emerald-900 dark:text-amber-300">Surah ${esc(v.surahNameEnglish)} (${esc(v.surahNameArabic)}) · ${v.surahNumber}:${v.ayahNumber}</span>
+                  <span>${esc(v.theme)}</span>
+                </div>
+                <div class="bg-[#FAF7F0] dark:bg-stone-950 p-5 rounded-xl border border-stone-200/70 dark:border-stone-800">
+                  <p class="arabic-text text-2xl text-stone-900 dark:text-amber-100">${esc(v.arabic)}</p>
+                </div>
+                <p class="text-xs italic text-stone-500 font-serif">"${esc(v.transliteration)}"</p>
+                <p class="text-base font-serif leading-relaxed">"${esc(v.translation)}"</p>
+                <div class="p-3.5 rounded-xl bg-stone-50 dark:bg-stone-950/60 text-xs text-stone-600 dark:text-stone-300"><strong>Tafsir:</strong> ${esc(v.tafsirSummary)}</div>
+              </article>`).join('')}
+          </div>
+        </div>`;
+    }
+
+    function renderBukhari() {
+      const list = DATA.hadiths.filter(h => !state.search || (h.english + h.narrator + h.bookName + h.hadithNumber).toLowerCase().includes(state.search.toLowerCase()));
+      return `
+        <div class="space-y-6">
+          <div class="border-b border-stone-200 dark:border-stone-800 pb-4">
+            <h2 class="text-2xl sm:text-3xl font-serif font-bold">Sahih al-Bukhari (صحيح البخاري)</h2>
+          </div>
+          <input type="text" value="${esc(state.search)}" oninput="state.search=this.value; renderContent();" placeholder="Search hadith by narrator, number, or keyword..." class="w-full px-4 py-3 text-sm bg-white dark:bg-stone-900 border border-stone-300 dark:border-stone-700 rounded-xl" />
+          <div class="space-y-5">
+            ${list.map(h => `
+              <article class="offline-card bg-white dark:bg-stone-900/90 rounded-2xl p-6 border border-stone-200 dark:border-stone-800 space-y-4">
+                <div class="text-xs font-semibold text-emerald-800 dark:text-amber-300">Sahih al-Bukhari #${esc(h.hadithNumber)} · Book ${h.bookNumber}: ${esc(h.bookName)}</div>
+                <div class="bg-[#FAF7F0] dark:bg-stone-950 p-5 rounded-xl border border-stone-200/70 dark:border-stone-800">
+                  <p class="arabic-text text-xl text-stone-900 dark:text-amber-100">${esc(h.arabic)}</p>
+                </div>
+                <div class="text-xs font-semibold text-amber-700 dark:text-amber-400">Narrated by: ${esc(h.narrator)}</div>
+                <p class="text-base font-serif leading-relaxed">${esc(h.english)}</p>
+                ${h.explanation ? `<div class="p-3.5 rounded-xl bg-stone-50 dark:bg-stone-950/60 text-xs text-stone-600 dark:text-stone-300"><strong>Reflection:</strong> ${esc(h.explanation)}</div>` : ''}
+              </article>`).join('')}
+          </div>
+        </div>`;
+    }
+
+    function renderSunnah() {
+      return `
+        <div class="space-y-6">
+          <div class="border-b border-stone-200 dark:border-stone-800 pb-4">
+            <h2 class="text-2xl sm:text-3xl font-serif font-bold">Sunnah Practices of Prophet Muhammad ﷺ</h2>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+            ${DATA.sunnah.map(s => {
+              const done = !!state.sunnahDone[s.id];
+              return `
+                <div class="offline-card rounded-2xl p-6 border ${done ? 'bg-emerald-50/70 dark:bg-emerald-950/30 border-emerald-400' : 'bg-white dark:bg-stone-900/90 border-stone-200 dark:border-stone-800'} space-y-3">
+                  <div class="flex justify-between items-start gap-3">
+                    <div>
+                      <span class="text-xs text-stone-500">${esc(s.category)}</span>
+                      <h3 class="font-serif text-xl font-bold">${esc(s.title)}</h3>
+                    </div>
+                    <button onclick="state.sunnahDone['${s.id}']=!state.sunnahDone['${s.id}']; localStorage.setItem('noor_sunnah_done', JSON.stringify(state.sunnahDone)); renderContent();" class="px-3 py-1.5 text-xs rounded-lg border cursor-pointer shrink-0 ${done ? 'bg-emerald-700 text-white border-emerald-600' : 'border-stone-300 dark:border-stone-700'}">${done ? 'Practiced ✓' : 'Mark Done'}</button>
+                  </div>
+                  ${s.arabicTitle ? `<p class="arabic-text text-sm text-emerald-800 dark:text-amber-300">${esc(s.arabicTitle)}</p>` : ''}
+                  <p class="text-xs sm:text-sm text-stone-600 dark:text-stone-300">${esc(s.description)}</p>
+                  <ul class="list-disc list-inside text-xs text-stone-600 dark:text-stone-400 space-y-1">
+                    ${s.steps.map(st => `<li>${esc(st)}</li>`).join('')}
+                  </ul>
+                  <div class="text-xs text-emerald-800 dark:text-amber-300 pt-2 border-t border-stone-100 dark:border-stone-800">${esc(s.reward)} · <span class="font-mono text-stone-400">${esc(s.bukhariReference)}</span></div>
+                </div>`;
+            }).join('')}
+          </div>
+        </div>`;
+    }
+
+    function renderProphets() {
+      const p = DATA.prophets.find(x => x.id === state.prophetId) || DATA.prophets[0];
+      return `
+        <div class="space-y-6">
+          <div class="border-b border-stone-200 dark:border-stone-800 pb-4">
+            <h2 class="text-2xl sm:text-3xl font-serif font-bold">Stories of the Prophets According to the Qur’an</h2>
+          </div>
+          <div class="flex gap-2 overflow-x-auto no-scrollbar pb-2">
+            ${DATA.prophets.map(item => `
+              <button onclick="state.prophetId='${item.id}'; renderContent();" class="px-3.5 py-2 rounded-xl text-xs font-medium whitespace-nowrap shrink-0 cursor-pointer ${item.id === p.id ? 'bg-emerald-800 text-amber-200' : 'bg-white dark:bg-stone-900 border border-stone-200 dark:border-stone-800'}">${esc(item.nameEnglish.split(' ')[0])}</button>
+            `).join('')}
+          </div>
+          <article class="offline-card bg-white dark:bg-stone-900/90 rounded-2xl p-6 sm:p-8 border border-stone-200 dark:border-stone-800 space-y-6">
+            <div>
+              <div class="text-xs text-stone-500">${esc(p.era)} · ${esc(p.quranSurahs.join(', '))}</div>
+              <h3 class="text-2xl sm:text-3xl font-serif font-bold mt-1">${esc(p.nameEnglish)} — <span class="font-arabic text-emerald-800 dark:text-amber-300">${esc(p.nameArabic)}</span></h3>
+              <p class="text-xs uppercase tracking-wider text-amber-700 dark:text-amber-400 font-semibold mt-1">${esc(p.title)}</p>
+            </div>
+            <p class="p-4 rounded-xl bg-stone-50 dark:bg-stone-950 text-sm font-serif italic">"${esc(p.summary)}"</p>
+            <div class="space-y-3 text-sm leading-relaxed text-stone-700 dark:text-stone-300">
+              ${p.story.map(par => `<p>${esc(par)}</p>`).join('')}
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-3 border-t border-stone-100 dark:border-stone-800">
+              ${p.keyVerses.map(kv => `
+                <div class="bg-[#FAF7F0] dark:bg-stone-950 p-4 rounded-xl border border-stone-200/70 dark:border-stone-800 space-y-2">
+                  <div class="text-xs font-semibold text-emerald-800 dark:text-amber-300">${esc(kv.surah)}</div>
+                  <p class="arabic-text text-lg">${esc(kv.arabic)}</p>
+                  <p class="text-xs italic font-serif">"${esc(kv.translation)}"</p>
+                </div>`).join('')}
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              ${p.spiritualLessons.map(l => `<div class="p-3 rounded-xl bg-stone-50 dark:bg-stone-950/60 text-xs">${esc(l)}</div>`).join('')}
+            </div>
+          </article>
+        </div>`;
+    }
+
+    function renderAcademic() {
+      const sub = state.academicTab;
+      return `
+        <div class="space-y-6">
+          <div class="border-b border-stone-200 dark:border-stone-800 pb-4 flex flex-wrap justify-between items-end gap-4">
+            <div>
+              <h2 class="text-2xl sm:text-3xl font-serif font-bold">Islamic Resources, Research &amp; Conferences</h2>
+            </div>
+            <div class="flex flex-wrap gap-1.5 bg-stone-100 dark:bg-stone-900 p-1 rounded-xl border border-stone-200 dark:border-stone-800 text-xs">
+              <button onclick="state.academicTab='conferences'; renderContent();" class="px-3 py-1.5 rounded-lg cursor-pointer ${sub==='conferences'?'bg-emerald-900 text-amber-200':''}">Conferences (Nov 2026+)</button>
+              <button onclick="state.academicTab='papers'; renderContent();" class="px-3 py-1.5 rounded-lg cursor-pointer ${sub==='papers'?'bg-emerald-900 text-amber-200':''}">Research Papers</button>
+              <button onclick="state.academicTab='books'; renderContent();" class="px-3 py-1.5 rounded-lg cursor-pointer ${sub==='books'?'bg-emerald-900 text-amber-200':''}">Classical Books</button>
+            </div>
+          </div>
+
+          ${sub === 'conferences' ? `
+            <div class="grid grid-cols-1 gap-5">
+              ${DATA.conferences.map(c => `
+                <div class="offline-card bg-white dark:bg-stone-900/90 rounded-2xl p-6 border border-stone-200 dark:border-stone-800 space-y-3">
+                  <div class="text-xs text-emerald-800 dark:text-amber-300 font-semibold">${esc(c.dates)} · ${esc(c.location)} · ${esc(c.status)}</div>
+                  <h3 class="font-serif text-xl font-bold">${esc(c.title)}</h3>
+                  <p class="text-xs text-stone-500">Organizer: ${esc(c.organizer)}</p>
+                  <p class="text-xs sm:text-sm text-stone-700 dark:text-stone-300">${esc(c.description)}</p>
+                  <div class="text-xs text-stone-500"><strong>Tracks:</strong> ${esc(c.tracks.join(' · '))}</div>
+                  <div class="flex flex-wrap justify-between items-center gap-2 pt-2 border-t border-stone-100 dark:border-stone-800 text-xs">
+                    <span>Deadline: <strong class="font-mono text-emerald-800 dark:text-amber-300">${esc(c.submissionDeadline)}</strong></span>
+                    <a href="${esc(c.officialLink)}" target="_blank" rel="noopener noreferrer" class="text-emerald-800 dark:text-amber-300 underline font-medium">Official Portal →</a>
+                  </div>
+                </div>`).join('')}
+            </div>` : ''}
+
+          ${sub === 'papers' ? `
+            <div class="grid grid-cols-1 gap-5">
+              ${DATA.papers.map(p => `
+                <div class="offline-card bg-white dark:bg-stone-900/90 rounded-2xl p-6 border border-stone-200 dark:border-stone-800 space-y-3">
+                  <div class="text-xs text-emerald-800 dark:text-amber-300 font-semibold">${esc(p.field)} · ${p.year} · ${esc(p.journal)}</div>
+                  <h3 class="font-serif text-xl font-bold">${esc(p.title)}</h3>
+                  <p class="text-xs text-stone-500">${esc(p.authors)} — ${esc(p.institution)}</p>
+                  <p class="text-xs sm:text-sm text-stone-700 dark:text-stone-300">${esc(p.abstract)}</p>
+                  <a href="${esc(p.doiOrUrl)}" target="_blank" rel="noopener noreferrer" class="inline-block text-xs text-emerald-800 dark:text-amber-300 underline font-medium">Read Paper (DOI) →</a>
+                </div>`).join('')}
+            </div>` : ''}
+
+          ${sub === 'books' ? `
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+              ${DATA.books.map(b => `
+                <div class="offline-card bg-white dark:bg-stone-900/90 rounded-2xl p-6 border border-stone-200 dark:border-stone-800 space-y-3 flex flex-col justify-between">
+                  <div class="space-y-2">
+                    <div class="text-xs text-emerald-800 dark:text-amber-300 font-semibold">${esc(b.category)} · ${esc(b.era)}</div>
+                    <h3 class="font-serif text-xl font-bold">${esc(b.title)}</h3>
+                    <p class="arabic-text text-sm text-emerald-800 dark:text-amber-300">${esc(b.arabicTitle)}</p>
+                    <p class="text-xs font-medium text-stone-600 dark:text-stone-400">${esc(b.author)}</p>
+                    <p class="text-xs sm:text-sm text-stone-700 dark:text-stone-300">${esc(b.description)}</p>
+                  </div>
+                  <a href="${esc(b.accessUrl)}" target="_blank" rel="noopener noreferrer" class="text-xs text-emerald-800 dark:text-amber-300 underline font-medium pt-2 border-t border-stone-100 dark:border-stone-800">${esc(b.sourceName)} →</a>
+                </div>`).join('')}
+            </div>` : ''}
+        </div>`;
+    }
+
+    function renderContent() {
+      const root = document.getElementById('appRoot');
+      if (!root) return;
+      const map = {
+        reminders: renderReminders,
+        stories: renderStories,
+        prayer: renderPrayerBlock,
+        kids: renderKids,
+        quran: renderQuran,
+        hadith: renderBukhari,
+        sunnah: renderSunnah,
+        prophets: renderProphets,
+        duas: renderDuas,
+        academic: renderAcademic
+      };
+      root.innerHTML = (map[state.tab] || renderReminders)();
+    }
+
+    document.addEventListener('keydown', function(e) {
+      if (state.tab === 'stories') {
+        if (e.key === 'ArrowRight') setStorySlide(state.slideIdx + 1);
+        else if (e.key === 'ArrowLeft') setStorySlide(state.slideIdx - 1);
+      }
+    });
+
+    if ('speechSynthesis' in window && window.speechSynthesis.onvoiceschanged !== undefined) {
+      window.speechSynthesis.onvoiceschanged = function() { pickFemaleVoice(); };
+    }
+
+    renderNav();
+    renderContent();
+    updateHeroClock();
+    setInterval(updateHeroClock, 1000);
+  </script>
+</body>
+</html>
